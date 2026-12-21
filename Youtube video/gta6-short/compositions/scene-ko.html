@@ -1,0 +1,97 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    .stage-box {
+      position: absolute;
+      left: 0;
+      top: 465px;
+      width: 1080px;
+      height: 640px;
+      overflow: hidden;
+      background: #000000;
+      border-top: 4px solid #c6f432;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+    }
+    .punch-wrap {
+      width: 100%;
+      height: 100%;
+      transform-origin: center center;
+    }
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .badge-live {
+      position: absolute;
+      left: 120px;
+      top: 486px;
+      padding: 6px 14px;
+      background: rgba(9, 9, 11, 0.85);
+      border: 1px solid rgba(198, 244, 50, 0.7);
+      border-radius: 999px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #c6f432;
+      z-index: 5;
+    }
+    .ko-stamp {
+      position: absolute;
+      left: 120px;
+      top: 492px;
+      padding: 8px 18px;
+      background: #c6f432;
+      color: #09090b;
+      border-radius: 8px;
+      font-family: "Archivo Black", sans-serif;
+      font-size: 30px;
+      letter-spacing: 0.04em;
+      opacity: 0;
+      z-index: 6;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-ko" data-width="1080" data-height="1920">
+    <div class="stage-box">
+      <div id="ko-punch" class="punch-wrap" data-layout-allow-overflow>
+        <video
+          id="ko-video"
+          class="clip"
+          src="assets/bar_ko_brawl.mp4"
+          data-start="0"
+          data-duration="19.3"
+          data-has-audio="true"
+        ></video>
+      </div>
+    </div>
+    <div id="ko-stamp" class="ko-stamp clip" data-start="14.88" data-duration="4.32">
+      K.O. · LIGHTS OUT
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#ko-punch", { scale: 1 }, 0);
+    // Tight punch-in on heavy exchange ("Nice hands, bro!")
+    tl.set("#ko-punch", { scale: 1.09 }, 11.5);
+    // Knockout punch impact zoom (synced to 14.88s transient)
+    tl.set("#ko-punch", { scale: 1.15, x: 24, y: 12 }, 14.88);
+    tl.set("#ko-punch", { scale: 1.04, x: 0, y: 0 }, 17.5);
+
+    tl.fromTo(
+      "#ko-stamp",
+      { opacity: 0, scale: 0.85 },
+      { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(1.7)" },
+      14.88
+    );
+    window.__timelines["scene-ko"] = tl;
+    tl.seek(0);
+  </script>
+</template>

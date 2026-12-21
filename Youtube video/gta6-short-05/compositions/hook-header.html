@@ -1,0 +1,28 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .header-slot { position: absolute; left: 120px; top: 288px; width: 760px; height: 162px; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
+    .eyebrow { font-family: "JetBrains Mono", monospace; font-size: 28px; font-weight: 700; letter-spacing: 0.08em; color: #10b981; text-transform: uppercase; }
+    .headline { font-family: "Archivo Black", sans-serif; font-size: 42px; line-height: 1.14; color: #ffffff; text-transform: uppercase; }
+    .pill { display: inline-block; background: #ff7a00; color: #06130e; padding: 2px 12px; border-radius: 8px; }
+    #hook-2 { opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="hook-header" data-width="1080" data-height="1920">
+    <div id="hook-1" class="header-slot clip" data-start="0" data-duration="19">
+      <div class="eyebrow">// GTA 6 · JASON &amp; CAL</div>
+      <div class="headline">CAL REALLY ASKED JASON<br />WHY SHE <span class="pill">GHOSTED HIM</span></div>
+    </div>
+    <div id="hook-2" class="header-slot clip" data-start="19" data-duration="18">
+      <div class="eyebrow">// ZERO FILTER BRO TALK</div>
+      <div class="headline">WAIT FOR CAL'S<br /><span class="pill">WILD QUESTION</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#hook-1", { opacity: 1 }, 0);
+    tl.to("#hook-1", { opacity: 0, duration: 0.15, ease: "power2.in" }, 18.85);
+    tl.fromTo("#hook-2", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power3.out" }, 19);
+    window.__timelines["hook-header"] = tl;
+    tl.seek(0);
+  </script>
+</template>

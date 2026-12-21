@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "historyId": "c3f31d54-7305-40b4-b649-70783327cb97",
+  "currentRevision": "098a1ce3-2e22-48cf-a5d6-6c0f354513d4",
+  "pendingChanges": false,
+  "files": {
+    "check-report.json": {
+      "hash": "0ce9de117fd0b4830677dac5506a817ea431acb511e5e34eda66b1c739616458",
+      "content": "/home/djagade/.cache/hyperframes/history/c3f31d54-7305-40b4-b649-70783327cb97/blobs/0c/0ce9de117fd0b4830677dac5506a817ea431acb511e5e34eda66b1c739616458"
+    },
+    "compositions/captions.html": {
+      "hash": "5b92d1ce55239fcd53a7be99d25fd17fc875e9a67c29245d07e424487becc3ef",
+      "content": "/home/djagade/.cache/hyperframes/history/c3f31d54-7305-40b4-b649-70783327cb97/blobs/5b/5b92d1ce55239fcd53a7be99d25fd17fc875e9a67c29245d07e424487becc3ef"
+    },
+    "compositions/hook-header.html": {
+      "hash": "c0f53a41f4f5e8fb5c56feaac60afaa8414532e50f4ee51fafd2074559aeadba",
+      "content": "/home/djagade/.cache/hyperframes/history/c3f31d54-7305-40b4-b649-70783327cb97/blobs/c0/c0f53a41f4f5e8fb5c56feaac60afaa8414532e50f4ee51fafd2074559aeadba"
+    },
+    "compositions/scene-a.html": {
+      "hash": "480707dc615b664efb8ccef0dc7f5c3b78be0c0373ed1d803e03849a46451bbc",
+      "content": "/home/djagade/.cache/hyperframes/history/c3f31d54-7305-40b4-b649-70783327cb97/blobs/48/480707dc615b664efb8ccef0dc7f5c3b78be0c0373ed1d803e03849a46451bbc"
+    },
+    "compositions/scene-b.html": {
+      "hash": "db06f6430ca8c60ecb1a05124537f45990202d0a65a7ab070262bdcc2f8f125f",
+      "content": "/home/djagade/.cache/hyperframes/history/c3f31d54-7305-40b4-b649-70783327cb97/blobs/db/db06f6430ca8c60ecb1a05124537f45990202d0a65a7ab070262bdcc2f8f125f"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "/home/djagade/.cache/hyperframes/history/c3f31d54-7305-40b4-b649-70783327cb97/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "5deec590c2595a7d39ae6dc6d9ddc915cac7982feaefe1db746b31ca651f1d8c",
+      "content": "/home/djagade/.cache/hyperframes/history/c3f31d54-7305-40b4-b649-70783327cb97/blobs/5d/5deec590c2595a7d39ae6dc6d9ddc915cac7982feaefe1db746b31ca651f1d8c"
+    },
+    "package.json": {
+      "hash": "6a388d5da67e1330348ddd42c2aef1456f3d47d7bc2e1d59e7ddd30c0edbbb61",
+      "content": "/home/djagade/.cache/hyperframes/history/c3f31d54-7305-40b4-b649-70783327cb97/blobs/6a/6a388d5da67e1330348ddd42c2aef1456f3d47d7bc2e1d59e7ddd30c0edbbb61"
+    },
+    "assets/mandy_a.mp4": {
+      "hash": "f9eff18a2705d4660821020397964a880b8e979c6941f3bf408c042b36784c1e",
+      "content": "/home/djagade/.cache/hyperframes/history/c3f31d54-7305-40b4-b649-70783327cb97/blobs/f9/f9eff18a2705d4660821020397964a880b8e979c6941f3bf408c042b36784c1e"
+    },
+    "assets/mandy_b.mp4": {
+      "hash": "e4e44adf4222737c19cdbbb33cbd3616b58f7a4492e857912e5fa9e76cf241ff",
+      "content": "/home/djagade/.cache/hyperframes/history/c3f31d54-7305-40b4-b649-70783327cb97/blobs/e4/e4e44adf4222737c19cdbbb33cbd3616b58f7a4492e857912e5fa9e76cf241ff"
+    }
+  },
+  "revisions": {
+    "098a1ce3-2e22-48cf-a5d6-6c0f354513d4": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796974739092,
+      "endedAt": 1796974739092,
+      "files": {
+        "check-report.json": {
+          "before": "/home/djagade/.cache/hyperframes/history/c3f31d54-7305-40b4-b649-70783327cb97/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "/home/djagade/.cache/hyperframes/history/c3f31d54-7305-40b4-b649-70783327cb97/blobs/0c/0ce9de117fd0b4830677dac5506a817ea431acb511e5e34eda66b1c739616458"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "23a72776-4238-48d7-ad43-689f54c44c6d"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "23a72776-4238-48d7-ad43-689f54c44c6d",
+        "scope": "project",
+        "report": "/home/djagade/Dhilip/Learning/gta6-short-02/.hyperframes/artifacts/checks/23a72776-4238-48d7-ad43-689f54c44c6d.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796974736840,
+        "contentHash": "9e3a093601bb0bfe2b808b20b2a45739b55d39aa53d5708e05ae68ad122d8a33",
+        "revision": null,
+        "inputFingerprint": "dd9960746aa15dd4dcadd46aa2dd3e5e0a36fde174de3e17ad16fa51870b3f37",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "68f36fe2-d293-4d90-9f1d-163f36f553f7",
+      "completedAt": 1796974767300,
+      "output": "/home/djagade/Dhilip/Learning/gta6-short-02/output/short-02-mandy-stalker.mp4",
+      "status": "completed",
+      "revision": "098a1ce3-2e22-48cf-a5d6-6c0f354513d4"
+    },
+    "retainedRevisions": [
+      "098a1ce3-2e22-48cf-a5d6-6c0f354513d4"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

@@ -1,0 +1,2770 @@
+1
+00:00:00,150 --> 00:00:02,550
+- I cut my finger making
+lunch, so I placed an order
+
+2
+00:00:02,550 --> 00:00:04,078
+for some band-aids a couple minutes ago,
+
+3
+00:00:04,078 --> 00:00:06,622
+and now they're four seconds away.
+
+4
+00:00:06,622 --> 00:00:07,575
+(drone whirs)
+
+5
+00:00:07,575 --> 00:00:08,790
+(bag plops on deck)
+
+6
+00:00:08,790 --> 00:00:11,086
+That is a nearly silent
+drone system that can
+
+7
+00:00:11,086 --> 00:00:14,550
+deliver a package from the
+sky right to my backyard
+
+8
+00:00:14,550 --> 00:00:18,180
+in as little as two minutes
+with dinner plate accuracy.
+
+9
+00:00:18,180 --> 00:00:20,130
+And as far as I am concerned,
+
+10
+00:00:20,130 --> 00:00:22,560
+that's basically teleportation.
+
+11
+00:00:22,560 --> 00:00:24,240
+This is the very near future
+
+12
+00:00:24,240 --> 00:00:27,060
+of package delivery from
+a company called Zipline.
+
+13
+00:00:27,060 --> 00:00:29,160
+It's been over a decade
+since we were first
+
+14
+00:00:29,160 --> 00:00:31,170
+promised drone delivery
+that looked like this.
+
+15
+00:00:31,170 --> 00:00:33,300
+And to be honest, I was
+never that stoked about it,
+
+16
+00:00:33,300 --> 00:00:34,950
+because I couldn't imagine that anyone
+
+17
+00:00:34,950 --> 00:00:37,380
+would actually want
+something that big and loud
+
+18
+00:00:37,380 --> 00:00:39,720
+with dangerously fast spinning propellers
+
+19
+00:00:39,720 --> 00:00:41,340
+landing anywhere near their house.
+
+20
+00:00:41,340 --> 00:00:43,080
+And that was a bummer,
+'cause with the explosion
+
+21
+00:00:43,080 --> 00:00:45,330
+of people using Amazon
+or food delivery apps
+
+22
+00:00:45,330 --> 00:00:48,630
+like DoorDash or Instacart,
+billions of doorstep deliveries
+
+23
+00:00:48,630 --> 00:00:50,220
+are now happening every year.
+
+24
+00:00:50,220 --> 00:00:51,870
+But when your lunch
+only weighs a few ounces
+
+25
+00:00:51,870 --> 00:00:53,880
+driving it to everyone with these two-ton,
+
+26
+00:00:53,880 --> 00:00:56,370
+gas-powered vehicles
+is wildly inefficient,
+
+27
+00:00:56,370 --> 00:00:58,500
+bad for the whole planet,
+and not to mention
+
+28
+00:00:58,500 --> 00:00:59,640
+just really slow.
+
+29
+00:00:59,640 --> 00:01:00,990
+Drone delivery would not only
+
+30
+00:01:00,990 --> 00:01:02,490
+take a lot of cars off the road,
+
+31
+00:01:02,490 --> 00:01:04,350
+but it would be a lot faster than a car,
+
+32
+00:01:04,350 --> 00:01:06,690
+it would be fully
+electric, fully autonomous,
+
+33
+00:01:06,690 --> 00:01:09,810
+and it would cost pennies
+worth of energy per delivery.
+
+34
+00:01:09,810 --> 00:01:12,540
+And with Zipline, because the
+droid that lowers the package
+
+35
+00:01:12,540 --> 00:01:14,910
+can move laterally in any
+direction, it could make
+
+36
+00:01:14,910 --> 00:01:17,607
+a dartboard-sized precision
+landing even in high winds,
+
+37
+00:01:17,607 --> 00:01:21,030
+while the main drone can
+stay 400 feet up in the sky,
+
+38
+00:01:21,030 --> 00:01:22,762
+making the whole thing whisper quiet.
+
+39
+00:01:22,762 --> 00:01:24,027
+(drone makes high pitched whistle)
+
+40
+00:01:24,027 --> 00:01:26,010
+That is very quiet.
+
+41
+00:01:26,010 --> 00:01:28,230
+Also due in part to the clever design
+
+42
+00:01:28,230 --> 00:01:29,910
+of these really funky propellers.
+
+43
+00:01:29,910 --> 00:01:32,820
+As you all know, I only
+make about 10 videos a year.
+
+44
+00:01:32,820 --> 00:01:34,876
+And while most are just
+sort of ridiculous-
+
+45
+00:01:34,876 --> 00:01:35,709
+(cannon explodes)
+
+46
+00:01:35,709 --> 00:01:36,759
+- [Offscreen Speaker] What?!
+
+47
+00:01:36,759 --> 00:01:37,757
+(devices explode)
+
+48
+00:01:37,757 --> 00:01:38,590
+(horn beeps)
+(person screams)
+
+49
+00:01:38,590 --> 00:01:39,423
+(foam bullet whizzes)
+
+50
+00:01:39,423 --> 00:01:40,256
+(bell dings)
+
+51
+00:01:40,256 --> 00:01:41,640
+I like to dedicate one video to showcase
+
+52
+00:01:41,640 --> 00:01:43,560
+how clever people are using engineering
+
+53
+00:01:43,560 --> 00:01:45,090
+to change the world for the better.
+
+54
+00:01:45,090 --> 00:01:47,460
+And to be clear, the company
+I'm talking about today
+
+55
+00:01:47,460 --> 00:01:50,220
+is not sponsoring this
+or paying me in any way.
+
+56
+00:01:50,220 --> 00:01:52,398
+I'm just really impressed by
+the work that they're doing
+
+57
+00:01:52,398 --> 00:01:53,790
+and how they're doing it.
+
+58
+00:01:53,790 --> 00:01:55,020
+So we'll circle back in a minute
+
+59
+00:01:55,020 --> 00:01:57,240
+to exactly how they're
+gonna pull off deliveries
+
+60
+00:01:57,240 --> 00:01:59,130
+using these short-range drones in a city.
+
+61
+00:01:59,130 --> 00:02:01,710
+But it begs the question, if
+they can make it work there,
+
+62
+00:02:01,710 --> 00:02:04,121
+why not use gliding drones
+to cover longer distances
+
+63
+00:02:04,121 --> 00:02:06,720
+to deliver critical medical supplies
+
+64
+00:02:06,720 --> 00:02:08,940
+for countries with lots
+of remote villages?
+
+65
+00:02:08,940 --> 00:02:11,379
+Well, as it turns out,
+catapulting life-saving blood
+
+66
+00:02:11,379 --> 00:02:14,310
+through the skies is what
+they've already been doing
+
+67
+00:02:14,310 --> 00:02:16,380
+for over six years, which is why we need
+
+68
+00:02:16,380 --> 00:02:19,590
+to head out to Rwanda to
+understand where this all started.
+
+69
+00:02:19,590 --> 00:02:21,420
+And immediately after showing up,
+
+70
+00:02:21,420 --> 00:02:23,933
+we were right in the thick of
+it as drones were taking off-
+
+71
+00:02:23,933 --> 00:02:26,760
+Wow! (laughing)
+
+72
+00:02:26,760 --> 00:02:27,807
+And landing-
+
+73
+00:02:27,807 --> 00:02:29,700
+That was another one land!
+
+74
+00:02:29,700 --> 00:02:30,974
+Every 90 seconds.
+
+75
+00:02:30,974 --> 00:02:32,772
+They're coming from everywhere.
+
+76
+00:02:32,772 --> 00:02:35,760
+And as a newcomer, it felt a bit chaotic.
+
+77
+00:02:35,760 --> 00:02:38,130
+But if you're gonna rack
+up 40 million miles worth
+
+78
+00:02:38,130 --> 00:02:38,982
+of drone flights,
+
+79
+00:02:38,982 --> 00:02:40,070
+(launcher zings)
+
+80
+00:02:40,070 --> 00:02:41,656
+your team needs to be operating
+
+81
+00:02:41,656 --> 00:02:44,160
+with the efficiency of an F1 pit crew.
+
+82
+00:02:44,160 --> 00:02:46,368
+So here's a crash course
+on how it all works.
+
+83
+00:02:46,368 --> 00:02:48,330
+It all starts with an order coming in
+
+84
+00:02:48,330 --> 00:02:50,640
+from a doctor at a
+hospital, say for example,
+
+85
+00:02:50,640 --> 00:02:51,933
+for an emergency supply of blood.
+
+86
+00:02:51,933 --> 00:02:54,330
+Then once it's all packed
+up, it gets passed out
+
+87
+00:02:54,330 --> 00:02:56,100
+to be placed in the belly of the drone,
+
+88
+00:02:56,100 --> 00:02:58,260
+and then the whole thing
+is placed on the launcher.
+
+89
+00:02:58,260 --> 00:02:59,591
+At that point, they attach the wings
+
+90
+00:02:59,591 --> 00:03:02,850
+and secure the battery,
+followed by the nose cone.
+
+91
+00:03:02,850 --> 00:03:04,530
+Then after some pre-flight safety checks,
+
+92
+00:03:04,530 --> 00:03:05,593
+they launch the drone (launcher zings),
+
+93
+00:03:05,593 --> 00:03:10,110
+all within 90 seconds
+of the order coming in.
+
+94
+00:03:10,110 --> 00:03:12,360
+The catapult launcher
+takes the drone from zero
+
+95
+00:03:12,360 --> 00:03:16,020
+to 65 miles an hour in a third of a second
+
+96
+00:03:16,020 --> 00:03:19,860
+which is literally less time
+than it takes you to blink.
+
+97
+00:03:19,860 --> 00:03:21,900
+And it's a pretty clever
+design, too, because it means
+
+98
+00:03:21,900 --> 00:03:24,570
+the drone immediately starts
+at its cruising speed,
+
+99
+00:03:24,570 --> 00:03:27,570
+where it takes much less
+energy to stay airborne.
+
+100
+00:03:27,570 --> 00:03:30,420
+Then once it's in the air
+cruising at 70 miles per hour,
+
+101
+00:03:30,420 --> 00:03:31,790
+it navigates its way to the hospital,
+
+102
+00:03:31,790 --> 00:03:35,820
+and upon arriving, opens the
+trap door to drop the package,
+
+103
+00:03:35,820 --> 00:03:38,070
+which lands safely using a parachute.
+
+104
+00:03:38,070 --> 00:03:39,390
+Having now completed the mission
+
+105
+00:03:39,390 --> 00:03:41,045
+it continues making all
+its own decisions to
+
+106
+00:03:41,045 --> 00:03:43,049
+autonomously navigate back home
+
+107
+00:03:43,049 --> 00:03:46,170
+from as far away as 150 miles round trip.
+
+108
+00:03:46,170 --> 00:03:48,240
+Then taking inspiration
+from an aircraft carrier,
+
+109
+00:03:48,240 --> 00:03:50,478
+as the drone approaches,
+the military-grade GPS
+
+110
+00:03:50,478 --> 00:03:53,430
+broadcasts its position
+within one centimeter.
+
+111
+00:03:53,430 --> 00:03:56,040
+So these two poles know
+exactly when to swing up
+
+112
+00:03:56,040 --> 00:03:58,710
+at the last possible
+moment, snagging a hook
+
+113
+00:03:58,710 --> 00:04:02,235
+on the tail with the cable,
+which safely slows it down.
+
+114
+00:04:02,235 --> 00:04:04,440
+Then once it's settled to a stop,
+
+115
+00:04:04,440 --> 00:04:07,110
+the crew comes in to remove
+the battery and wings,
+
+116
+00:04:07,110 --> 00:04:08,820
+and it all goes back into rotation.
+
+117
+00:04:08,820 --> 00:04:12,330
+The whole thing is really
+impressive and incredibly robust,
+
+118
+00:04:12,330 --> 00:04:14,700
+which means it works in
+pretty much any weather.
+
+119
+00:04:14,700 --> 00:04:16,110
+And because there's no human steering it,
+
+120
+00:04:16,110 --> 00:04:17,850
+it has no issues flying at night.
+
+121
+00:04:17,850 --> 00:04:20,220
+So they run the operation 24 hours a day,
+
+122
+00:04:20,220 --> 00:04:22,035
+which is how in six years,
+they've managed to make
+
+123
+00:04:22,035 --> 00:04:26,220
+those half a million, often
+lifesaving deliveries.
+
+124
+00:04:26,220 --> 00:04:29,130
+That is the uppermost
+top of the iceberg tip
+
+125
+00:04:29,130 --> 00:04:31,080
+of how they're doing what they're doing.
+
+126
+00:04:31,080 --> 00:04:32,970
+But what you should know is six years ago
+
+127
+00:04:32,970 --> 00:04:35,370
+all the experts told them
+this was a hopeless cause
+
+128
+00:04:35,370 --> 00:04:37,024
+and failure was a near certainty,
+
+129
+00:04:37,024 --> 00:04:38,850
+and they kind of weren't wrong.
+
+130
+00:04:38,850 --> 00:04:40,290
+- Building an engineering
+product take time.
+
+131
+00:04:40,290 --> 00:04:42,840
+So you prototype, you know, you build it,
+
+132
+00:04:42,840 --> 00:04:44,400
+and then you fail, and
+then you try it again,
+
+133
+00:04:44,400 --> 00:04:45,233
+and you fail, and you try it again,
+
+134
+00:04:45,233 --> 00:04:47,489
+until you have this shiny
+product that you want.
+
+135
+00:04:47,489 --> 00:04:49,920
+This is a different type of aircraft.
+
+136
+00:04:49,920 --> 00:04:50,940
+This is not what we had.
+
+137
+00:04:50,940 --> 00:04:54,270
+The first one used to land
+on these inflated mattresses.
+
+138
+00:04:54,270 --> 00:04:55,453
+The vehicle had a hook on the back.
+
+139
+00:04:55,453 --> 00:04:56,286
+- [Mark] Yeah.
+
+140
+00:04:56,286 --> 00:04:57,119
+- By the tail.
+- Yeah.
+
+141
+00:04:57,119 --> 00:04:58,710
+- [Engineer] The tail would
+deploy like an aircraft carrier.
+
+142
+00:04:58,710 --> 00:04:59,635
+- [Mark] Yeah.
+
+143
+00:04:59,635 --> 00:05:00,468
+- [Engineer] And then the
+fishing pole would pull it,
+
+144
+00:05:00,468 --> 00:05:01,980
+and it would land on the mattress.
+
+145
+00:05:01,980 --> 00:05:03,990
+- [Mark] First of all, he's
+not saying that figuratively.
+
+146
+00:05:03,990 --> 00:05:05,910
+They were scrappy in the early days,
+
+147
+00:05:05,910 --> 00:05:08,700
+using actual fishing poles,
+as you could see here.
+
+148
+00:05:08,700 --> 00:05:10,260
+And secondly, this is Abdul.
+
+149
+00:05:10,260 --> 00:05:12,240
+And what you should know
+about Abdul is he grew up
+
+150
+00:05:12,240 --> 00:05:15,210
+in Rwanda, not far from where
+these drones are launching.
+
+151
+00:05:15,210 --> 00:05:17,190
+And while he would eventually
+go on to do graduate work
+
+152
+00:05:17,190 --> 00:05:19,560
+in robotics, attending
+both Stanford and Harvard,
+
+153
+00:05:19,560 --> 00:05:22,067
+he got his start in engineering
+from much more simple means.
+
+154
+00:05:22,067 --> 00:05:26,250
+- I remember that I would
+make cars from milk boxes
+
+155
+00:05:26,250 --> 00:05:27,450
+that, you know, was leftover.
+
+156
+00:05:27,450 --> 00:05:29,850
+You know, we would add tires
+then and use it as a car.
+
+157
+00:05:29,850 --> 00:05:32,238
+- Abdul was orphaned as
+a child when he lost both
+
+158
+00:05:32,238 --> 00:05:34,665
+of his parents and all
+three of his siblings
+
+159
+00:05:34,665 --> 00:05:38,250
+in the Rwandan genocide,
+narrowly escaping himself.
+
+160
+00:05:38,250 --> 00:05:40,620
+But he didn't give up on
+his passion for engineering.
+
+161
+00:05:40,620 --> 00:05:42,270
+And so as he got older, he would go around
+
+162
+00:05:42,270 --> 00:05:45,060
+to all the local hospitals,
+fixing their MRI machines
+
+163
+00:05:45,060 --> 00:05:46,770
+for free, using knowledge he gained
+
+164
+00:05:46,770 --> 00:05:48,360
+from watching YouTube videos.
+
+165
+00:05:48,360 --> 00:05:50,940
+Abdul's the very first
+Zipline employee in Rwanda,
+
+166
+00:05:50,940 --> 00:05:52,830
+and he really helped to pioneer so many
+
+167
+00:05:52,830 --> 00:05:54,690
+of the systems they have in place today
+
+168
+00:05:54,690 --> 00:05:56,340
+that are now used all over the world.
+
+169
+00:05:56,340 --> 00:05:58,725
+And so in an effort to
+test those very systems,
+
+170
+00:05:58,725 --> 00:06:00,900
+I wanted to see if it was robust enough
+
+171
+00:06:00,900 --> 00:06:03,610
+that even a total newb like
+me could send out an order.
+
+172
+00:06:03,610 --> 00:06:05,816
+Oh, we got one.
+
+173
+00:06:05,816 --> 00:06:06,905
+Panic!
+
+174
+00:06:06,905 --> 00:06:07,890
+- (laughs) Don't worry.
+
+175
+00:06:07,890 --> 00:06:08,723
+- Don't worry?
+
+176
+00:06:08,723 --> 00:06:09,556
+Okay.
+
+177
+00:06:09,556 --> 00:06:10,389
+Gloves, okay? (blows air into glove)
+
+178
+00:06:10,389 --> 00:06:11,400
+Good enough. (snaps glove)
+
+179
+00:06:11,400 --> 00:06:12,233
+This is where the blood is, right?
+
+180
+00:06:12,233 --> 00:06:13,290
+- O positive.
+
+181
+00:06:13,290 --> 00:06:14,123
+- It's O positive.
+
+182
+00:06:14,123 --> 00:06:14,956
+- [Worker] Yeah.
+
+183
+00:06:14,956 --> 00:06:16,920
+- I feel like I shouldn't
+be touching this.
+
+184
+00:06:16,920 --> 00:06:17,753
+Stay calm.
+
+185
+00:06:17,753 --> 00:06:18,870
+That's the number one rule.
+
+186
+00:06:18,870 --> 00:06:19,703
+- Now you scan it.
+
+187
+00:06:19,703 --> 00:06:20,536
+- Scan it?
+
+188
+00:06:20,536 --> 00:06:21,369
+(scanner beeps)
+
+189
+00:06:21,369 --> 00:06:22,202
+- Do six wraps.
+
+190
+00:06:22,202 --> 00:06:23,035
+- Like this?
+
+191
+00:06:23,035 --> 00:06:24,378
+- Two, three, four-
+
+192
+00:06:24,378 --> 00:06:25,461
+- Five, okay.
+
+193
+00:06:26,378 --> 00:06:29,529
+(rips paper and grunts)
+
+194
+00:06:29,529 --> 00:06:31,386
+(label snaps in the air)
+
+195
+00:06:31,386 --> 00:06:32,219
+(Worker chuckles)
+
+196
+00:06:32,219 --> 00:06:33,060
+Just out here saving lives.
+
+197
+00:06:33,060 --> 00:06:35,397
+And once I ring the bell, (bell dings)
+
+198
+00:06:35,397 --> 00:06:37,470
+it's the drone team's problem.
+
+199
+00:06:37,470 --> 00:06:39,420
+Okay, what do I do?
+
+200
+00:06:39,420 --> 00:06:40,860
+- Check if there's no tangles.
+
+201
+00:06:40,860 --> 00:06:41,730
+- [Mark] And push it here?
+
+202
+00:06:41,730 --> 00:06:42,563
+Out of my way.
+
+203
+00:06:42,563 --> 00:06:43,470
+I'm comin' through!
+
+204
+00:06:43,470 --> 00:06:44,303
+The wings.
+
+205
+00:06:44,303 --> 00:06:45,136
+How's that?
+
+206
+00:06:45,136 --> 00:06:45,969
+Battery?
+
+207
+00:06:45,969 --> 00:06:46,802
+Which one do we pick?
+
+208
+00:06:46,802 --> 00:06:47,703
+There's so many!
+
+209
+00:06:49,620 --> 00:06:51,658
+So after a final check
+of the drone's condition
+
+210
+00:06:51,658 --> 00:06:54,952
+little bit of look to the right and cough.
+
+211
+00:06:54,952 --> 00:06:56,076
+(instruments beep)
+
+212
+00:06:56,076 --> 00:06:58,749
+(propellers whir)
+
+213
+00:06:58,749 --> 00:06:59,582
+(launcher zings)
+
+214
+00:06:59,582 --> 00:07:00,552
+We had lift off.
+
+215
+00:07:00,552 --> 00:07:01,665
+Yeehah!
+
+216
+00:07:01,665 --> 00:07:03,126
+I'm a hero.
+
+217
+00:07:03,126 --> 00:07:04,367
+We did it.
+
+218
+00:07:04,367 --> 00:07:07,493
+I just like saved life basically.
+
+219
+00:07:07,493 --> 00:07:08,433
+Wow!
+
+220
+00:07:09,330 --> 00:07:11,460
+How do you guys do this all day long?
+
+221
+00:07:11,460 --> 00:07:13,860
+So now that I had a pretty
+good feel for the launch site,
+
+222
+00:07:13,860 --> 00:07:15,960
+we headed out to see
+where some of these drones
+
+223
+00:07:15,960 --> 00:07:17,430
+were actually flying to.
+
+224
+00:07:17,430 --> 00:07:19,740
+So we left the launch site like
+three and a half hours ago.
+
+225
+00:07:19,740 --> 00:07:21,060
+We're driving to this remote hospital
+
+226
+00:07:21,060 --> 00:07:23,070
+on these really windy roads.
+
+227
+00:07:23,070 --> 00:07:24,810
+And as we've been driving,
+we've been tracking
+
+228
+00:07:24,810 --> 00:07:26,354
+and seeing some of these Zipline drones
+
+229
+00:07:26,354 --> 00:07:29,490
+delivering blood and medical
+supplies to this hospital.
+
+230
+00:07:29,490 --> 00:07:30,750
+So since we're about a half hour out
+
+231
+00:07:30,750 --> 00:07:33,300
+I thought it would be fun to
+place my own emergency order.
+
+232
+00:07:33,300 --> 00:07:34,864
+Then it could meet us when we get there.
+
+233
+00:07:34,864 --> 00:07:37,890
+'Cause when you need extra ointment,
+
+234
+00:07:37,890 --> 00:07:39,270
+you just need extra ointment.
+
+235
+00:07:39,270 --> 00:07:41,640
+And sure enough, a few
+minutes after arriving
+
+236
+00:07:41,640 --> 00:07:44,550
+I got a notification
+for an incoming package.
+
+237
+00:07:44,550 --> 00:07:47,220
+This is wild, because
+we're like four hours away
+
+238
+00:07:47,220 --> 00:07:49,053
+on some really windy roads.
+
+239
+00:07:50,850 --> 00:07:51,683
+I got it!
+
+240
+00:07:54,493 --> 00:07:56,681
+(laughs) Close.
+
+241
+00:07:56,681 --> 00:07:57,720
+So close.
+
+242
+00:07:57,720 --> 00:07:59,130
+- And so after opening the package
+
+243
+00:07:59,130 --> 00:08:00,750
+and checking their handiwork,
+
+244
+00:08:00,750 --> 00:08:03,660
+I asked if I could speak
+to a few of the doctors.
+
+245
+00:08:03,660 --> 00:08:05,460
+When's the last time you delivered a baby
+
+246
+00:08:05,460 --> 00:08:07,530
+- In few minutes ago.
+
+247
+00:08:07,530 --> 00:08:09,480
+- A few minutes ago? (laughing)
+
+248
+00:08:09,480 --> 00:08:11,130
+That's pretty fresh.
+
+249
+00:08:11,130 --> 00:08:14,460
+- For the doctors, it was like a miracle.
+
+250
+00:08:14,460 --> 00:08:17,940
+- With Zipline, we are sure
+that in 15 to 20 minutes,
+
+251
+00:08:17,940 --> 00:08:19,377
+we're going to get what we need.
+
+252
+00:08:19,377 --> 00:08:21,840
+And you are sure that
+patient will be saved.
+
+253
+00:08:21,840 --> 00:08:24,480
+- But it wasn't just the
+doctors who were big on Zipline.
+
+254
+00:08:24,480 --> 00:08:25,860
+I also spoke with a handful
+
+255
+00:08:25,860 --> 00:08:27,505
+of patients who for
+various different reasons
+
+256
+00:08:27,505 --> 00:08:31,047
+are all alive today because
+of a Zipline delivery.
+
+257
+00:08:31,047 --> 00:08:31,880
+(speaking foreign language)
+
+258
+00:08:31,880 --> 00:08:33,690
+- [Translator] Every time
+when I see the drones around
+
+259
+00:08:33,690 --> 00:08:36,900
+I just think that someone's
+life is going to be saved.
+
+260
+00:08:36,900 --> 00:08:39,390
+- And that's kind of true,
+'cause their drones have reduced
+
+261
+00:08:39,390 --> 00:08:42,930
+in-hospital maternal mortality by 88%.
+
+262
+00:08:42,930 --> 00:08:45,210
+Zipline has two launch sites
+that give them coverage
+
+263
+00:08:45,210 --> 00:08:47,520
+for pretty much anywhere
+in Rwanda, but they also
+
+264
+00:08:47,520 --> 00:08:49,646
+have operations running
+in all of these countries.
+
+265
+00:08:49,646 --> 00:08:52,830
+And while they serve 3000
+hospitals globally today,
+
+266
+00:08:52,830 --> 00:08:55,500
+that number will be 10,000
+by the end of the the year.
+
+267
+00:08:55,500 --> 00:08:57,780
+All right, so we've covered
+their long range country
+
+268
+00:08:57,780 --> 00:08:59,741
+delivery drones, which means
+we've now got the context
+
+269
+00:08:59,741 --> 00:09:02,910
+to talk about their short
+range city delivery drones.
+
+270
+00:09:02,910 --> 00:09:05,550
+But first I just have to
+interject here and say
+
+271
+00:09:05,550 --> 00:09:08,640
+I was blown away by Rwanda as a country.
+
+272
+00:09:08,640 --> 00:09:10,530
+I mean right outta the
+gate, their stoplights
+
+273
+00:09:10,530 --> 00:09:12,293
+are really cool because
+they're just countdowns
+
+274
+00:09:12,293 --> 00:09:14,040
+till the light turns green.
+
+275
+00:09:14,040 --> 00:09:16,830
+They can balance and
+carry pretty much anything
+
+276
+00:09:16,830 --> 00:09:19,920
+on their heads, and there's
+motorcycle taxis everywhere.
+
+277
+00:09:19,920 --> 00:09:22,800
+And given that when in Rwanda,
+you do as the Rwandans do
+
+278
+00:09:22,800 --> 00:09:25,474
+whenever possible, that's
+how we got around ourselves.
+
+279
+00:09:25,474 --> 00:09:26,913
+What a freakin' boost!
+
+280
+00:09:27,780 --> 00:09:30,900
+Everyone was also super
+friendly everywhere we went.
+
+281
+00:09:30,900 --> 00:09:33,232
+Well, not everyone, because
+if you stop to play soccer
+
+282
+00:09:33,232 --> 00:09:34,890
+with some random kids-
+
+283
+00:09:34,890 --> 00:09:36,170
+Am I good, am I good?
+
+284
+00:09:37,380 --> 00:09:40,590
+Just know they're not
+gonna take it easy on you.
+
+285
+00:09:40,590 --> 00:09:41,423
+(kids laugh)
+
+286
+00:09:41,423 --> 00:09:43,230
+Besides the fact that
+Messi seems to like it,
+
+287
+00:09:43,230 --> 00:09:45,210
+before traveling there,
+the only real thing
+
+288
+00:09:45,210 --> 00:09:47,372
+I knew about Rwanda was
+the Rwandan genocide
+
+289
+00:09:47,372 --> 00:09:49,650
+that took place about 30 years ago.
+
+290
+00:09:49,650 --> 00:09:52,290
+And while there are still
+plenty of battle scars,
+
+291
+00:09:52,290 --> 00:09:55,620
+as horrific as that was, it
+sort of galvanized the country
+
+292
+00:09:55,620 --> 00:09:57,810
+into a period of healing and solidarity
+
+293
+00:09:57,810 --> 00:09:59,880
+as a single Rwandan people, instead
+
+294
+00:09:59,880 --> 00:10:01,380
+of divisive ethnic groups.
+
+295
+00:10:01,380 --> 00:10:03,120
+For example, on the last
+Saturday of the month,
+
+296
+00:10:03,120 --> 00:10:05,515
+literally everyone spends
+the day picking up trash
+
+297
+00:10:05,515 --> 00:10:07,830
+and volunteering in
+their local communities.
+
+298
+00:10:07,830 --> 00:10:08,850
+And that's one of the reasons
+
+299
+00:10:08,850 --> 00:10:10,410
+you hardly see litter anywhere.
+
+300
+00:10:10,410 --> 00:10:12,290
+The other one being 15
+years ago, they were one
+
+301
+00:10:12,290 --> 00:10:15,660
+of the first countries to
+ban all single-use plastics.
+
+302
+00:10:15,660 --> 00:10:18,270
+There was just a pervasive
+optimism in the air.
+
+303
+00:10:18,270 --> 00:10:21,330
+Everyone was moving with the
+purpose everywhere we went,
+
+304
+00:10:21,330 --> 00:10:23,340
+not just working hard but working smart
+
+305
+00:10:23,340 --> 00:10:25,170
+with their resources on hand.
+
+306
+00:10:25,170 --> 00:10:26,074
+Yeah, buddy!
+
+307
+00:10:26,074 --> 00:10:29,070
+Including their improvised soccer balls.
+
+308
+00:10:29,070 --> 00:10:31,163
+For over a decade attending
+school up to age 16
+
+309
+00:10:31,163 --> 00:10:33,990
+has been both mandatory and free.
+
+310
+00:10:33,990 --> 00:10:35,880
+And when you combine
+that with leapfrogging
+
+311
+00:10:35,880 --> 00:10:37,950
+to new technologies like drone delivery,
+
+312
+00:10:37,950 --> 00:10:40,260
+for the last decade their
+economy has been growing
+
+313
+00:10:40,260 --> 00:10:42,810
+at four times the rate of the US economy,
+
+314
+00:10:42,810 --> 00:10:43,920
+while their violent crime rate
+
+315
+00:10:43,920 --> 00:10:46,140
+has been 15 times less than the US.
+
+316
+00:10:46,140 --> 00:10:48,960
+And finally the most awe-inducing
+part of the whole trip
+
+317
+00:10:48,960 --> 00:10:50,645
+was when I hiked to see an entire family
+
+318
+00:10:50,645 --> 00:10:53,760
+of mountain gorillas up close in the wild,
+
+319
+00:10:53,760 --> 00:10:56,460
+which was equal parts
+adorable and terrifying.
+
+320
+00:10:56,460 --> 00:10:58,108
+I think he's looking at me.
+
+321
+00:10:58,108 --> 00:11:00,946
+Mountain gorillas only exist
+in these two tiny red regions,
+
+322
+00:11:00,946 --> 00:11:03,366
+and while there's only a
+thousand left in the world
+
+323
+00:11:03,366 --> 00:11:05,670
+I got to just chill with 20 of 'em.
+
+324
+00:11:05,670 --> 00:11:06,867
+They're critically endangered.
+
+325
+00:11:06,867 --> 00:11:09,090
+But thanks to Rwandan
+conservation efforts,
+
+326
+00:11:09,090 --> 00:11:11,340
+funded by people paying
+for brief visits like this,
+
+327
+00:11:11,340 --> 00:11:14,700
+their numbers have climbed
+by 200 over the past decade.
+
+328
+00:11:14,700 --> 00:11:17,280
+All that's to say that besides
+of course, my own country,
+
+329
+00:11:17,280 --> 00:11:19,590
+Rwanda is my new second-favorite country.
+
+330
+00:11:19,590 --> 00:11:20,423
+We got this.
+
+331
+00:11:20,423 --> 00:11:22,170
+And next time I go back,
+I'm bringing a bunch
+
+332
+00:11:22,170 --> 00:11:23,370
+of soccer balls-
+
+333
+00:11:23,370 --> 00:11:24,203
+Oh yeah!
+
+334
+00:11:24,203 --> 00:11:25,223
+Which I will give away to any kid
+
+335
+00:11:25,223 --> 00:11:27,557
+who just promises not to embarrass me.
+
+336
+00:11:27,557 --> 00:11:28,974
+(animated firebomb explodes)
+
+337
+00:11:28,974 --> 00:11:31,200
+Okay, so now let's talk a little bit more
+
+338
+00:11:31,200 --> 00:11:33,420
+about these new short-range city drones.
+
+339
+00:11:33,420 --> 00:11:35,700
+Because for the 4 billion
+doorstep deliveries
+
+340
+00:11:35,700 --> 00:11:37,260
+that will happen this year in the US,
+
+341
+00:11:37,260 --> 00:11:39,780
+and that number doesn't even
+include Amazon, by the way,
+
+342
+00:11:39,780 --> 00:11:41,068
+Why not at least try and take some
+
+343
+00:11:41,068 --> 00:11:44,580
+of those slow-moving-traffic-causing,
+two-ton-gas-guzzling
+
+344
+00:11:44,580 --> 00:11:47,670
+cars off the road, in exchange
+for a much faster delivery
+
+345
+00:11:47,670 --> 00:11:50,130
+that's also electric,
+autonomous, really quiet,
+
+346
+00:11:50,130 --> 00:11:51,203
+and zero emissions.
+
+347
+00:11:51,203 --> 00:11:53,010
+And while the solution
+of dropping down a droid
+
+348
+00:11:53,010 --> 00:11:54,810
+that could perfectly control its landing
+
+349
+00:11:54,810 --> 00:11:57,180
+from super high up seemed
+promising and way better
+
+350
+00:11:57,180 --> 00:11:58,877
+than something like this that
+had been proposed before,
+
+351
+00:11:58,877 --> 00:12:02,340
+when they first told me about
+it, I had two main questions.
+
+352
+00:12:02,340 --> 00:12:04,530
+One, how loud and disruptive are they?
+
+353
+00:12:04,530 --> 00:12:06,509
+Because the last thing we
+want are annoying drones
+
+354
+00:12:06,509 --> 00:12:08,790
+buzzing by our rooftops all day.
+
+355
+00:12:08,790 --> 00:12:10,530
+And two, how safe are they?
+
+356
+00:12:10,530 --> 00:12:11,363
+Because the other last thing we want
+
+357
+00:12:11,363 --> 00:12:14,190
+is for those same annoying
+drones to start falling
+
+358
+00:12:14,190 --> 00:12:15,660
+down on us from the sky.
+
+359
+00:12:15,660 --> 00:12:18,300
+I also had a bonus third
+question around how a business
+
+360
+00:12:18,300 --> 00:12:20,820
+is even supposed to load in
+their items for delivery.
+
+361
+00:12:20,820 --> 00:12:22,110
+And so in a search for answers,
+
+362
+00:12:22,110 --> 00:12:23,237
+I went right to their headquarters
+
+363
+00:12:23,237 --> 00:12:25,800
+not that far down the
+road from where I live.
+
+364
+00:12:25,800 --> 00:12:27,270
+And the first thing
+you notice in the lobby
+
+365
+00:12:27,270 --> 00:12:29,580
+is this really cool
+projection that not only shows
+
+366
+00:12:29,580 --> 00:12:31,230
+the total number of flights they've flown,
+
+367
+00:12:31,230 --> 00:12:33,180
+now at over half million,
+but it also shows
+
+368
+00:12:33,180 --> 00:12:35,040
+all the long-range drones
+they have in the air
+
+369
+00:12:35,040 --> 00:12:36,960
+at that exact moment, delivering
+
+370
+00:12:36,960 --> 00:12:39,330
+those critical medical
+supplies all around the world.
+
+371
+00:12:39,330 --> 00:12:40,756
+And this isn't now just where they design
+
+372
+00:12:40,756 --> 00:12:42,090
+and build all their drones.
+
+373
+00:12:42,090 --> 00:12:44,430
+It's also where they do
+a lot of their testing.
+
+374
+00:12:44,430 --> 00:12:48,360
+And they test pretty much
+everything in every way possible
+
+375
+00:12:48,360 --> 00:12:51,450
+before getting it out to the
+field as quickly as possible.
+
+376
+00:12:51,450 --> 00:12:52,950
+And according to their CEO, Keller,
+
+377
+00:12:52,950 --> 00:12:54,900
+this is something they
+discovered early on.
+
+378
+00:12:54,900 --> 00:12:57,510
+- Our key insight was we were dumb,
+
+379
+00:12:57,510 --> 00:12:59,790
+and we basically always
+assumed we were dumb.
+
+380
+00:12:59,790 --> 00:13:01,410
+And for that reason,
+when we designed things,
+
+381
+00:13:01,410 --> 00:13:03,111
+we got them into the
+real world super fast.
+
+382
+00:13:03,111 --> 00:13:03,944
+- [Mark] Yeah.
+
+383
+00:13:03,944 --> 00:13:05,640
+- [Keller] And learned
+by serving real people.
+
+384
+00:13:05,640 --> 00:13:06,473
+- [Mark] Yeah.
+
+385
+00:13:06,473 --> 00:13:07,650
+- And you learn so much
+
+386
+00:13:07,650 --> 00:13:10,050
+that you can't learn in a
+lab or in an ivory tower.
+
+387
+00:13:10,050 --> 00:13:11,850
+- And so before we actually hear
+
+388
+00:13:11,850 --> 00:13:13,650
+just how quiet these things are,
+
+389
+00:13:13,650 --> 00:13:15,960
+I just wanna echo that
+all the best engineers
+
+390
+00:13:15,960 --> 00:13:18,750
+I've ever known have had
+that same level of humility,
+
+391
+00:13:18,750 --> 00:13:20,289
+knowing there's no better way to learn
+
+392
+00:13:20,289 --> 00:13:22,470
+than to test and to break stuff.
+
+393
+00:13:22,470 --> 00:13:23,793
+That's why I named the
+toy company I started
+
+394
+00:13:23,793 --> 00:13:26,070
+that has the express goal of teaching kids
+
+395
+00:13:26,070 --> 00:13:28,230
+to think like engineers, CrunchLabs.
+
+396
+00:13:28,230 --> 00:13:30,120
+It's because things are supposed to crunch
+
+397
+00:13:30,120 --> 00:13:32,010
+and to break and to fail along the way.
+
+398
+00:13:32,010 --> 00:13:33,810
+And so if I could get
+them to do more than just
+
+399
+00:13:33,810 --> 00:13:37,290
+passively watch a video by
+building something alongside me
+
+400
+00:13:37,290 --> 00:13:39,188
+while we talk about the
+physics of what's going on,
+
+401
+00:13:39,188 --> 00:13:41,855
+then I know the principles
+will really sink in.
+
+402
+00:13:41,855 --> 00:13:42,688
+- Yes.
+
+403
+00:13:42,688 --> 00:13:44,670
+- So if you wanna have a
+ton of fun while building up
+
+404
+00:13:44,670 --> 00:13:46,890
+that resiliency in your
+brain like a muscle-
+
+405
+00:13:46,890 --> 00:13:47,723
+- That works!
+
+406
+00:13:47,723 --> 00:13:48,946
+- [Mark] Just head to CrunchLabs.com
+
+407
+00:13:48,946 --> 00:13:50,490
+or use the link in the video description.
+
+408
+00:13:50,490 --> 00:13:52,744
+All right, so to answer my first question
+
+409
+00:13:52,744 --> 00:13:56,037
+on the noise level, I'll just
+show you my actual reaction
+
+410
+00:13:56,037 --> 00:13:57,750
+to the first time I heard it.
+
+411
+00:13:57,750 --> 00:13:59,373
+I mean, I hear something.
+
+412
+00:14:01,320 --> 00:14:03,660
+But I cannot believe that's airborne!
+
+413
+00:14:03,660 --> 00:14:05,040
+Are you serious?
+
+414
+00:14:05,040 --> 00:14:06,870
+And I just wish there was
+a better way to convey this
+
+415
+00:14:06,870 --> 00:14:08,820
+on video, but here's my best attempt.
+
+416
+00:14:08,820 --> 00:14:10,011
+You'll first hear a leaf blower,
+
+417
+00:14:10,011 --> 00:14:12,470
+then a typical hobby drone
+that weighs one pound,
+
+418
+00:14:12,470 --> 00:14:15,090
+then their drone that weighs 50 pounds.
+
+419
+00:14:15,090 --> 00:14:16,710
+And of course, I've kept the audio levels
+
+420
+00:14:16,710 --> 00:14:17,543
+completely untouched for all three.
+
+421
+00:14:17,543 --> 00:14:20,309
+(leaf blower hums)
+
+422
+00:14:21,225 --> 00:14:24,350
+(drone whirs)
+
+423
+00:14:24,350 --> 00:14:25,440
+(drone lightly whistles)
+
+424
+00:14:25,440 --> 00:14:27,600
+That is whisper quiet.
+
+425
+00:14:27,600 --> 00:14:29,572
+That is very quiet.
+
+426
+00:14:29,572 --> 00:14:31,650
+(cow moos)
+
+427
+00:14:31,650 --> 00:14:36,650
+That cow is way louder
+(laughing) than that drone.
+
+428
+00:14:36,720 --> 00:14:39,090
+I bet the mic picked up that cow.
+
+429
+00:14:39,090 --> 00:14:41,430
+And this test was
+incredibly surprising to me,
+
+430
+00:14:41,430 --> 00:14:43,230
+because I sort of just assumed the weight
+
+431
+00:14:43,230 --> 00:14:46,440
+of a thing would exactly
+determine how loud the propellers
+
+432
+00:14:46,440 --> 00:14:49,290
+will end up being to keep
+that thing in the air.
+
+433
+00:14:49,290 --> 00:14:51,120
+But it turns out that's not actually true,
+
+434
+00:14:51,120 --> 00:14:52,650
+even if you just look at nature.
+
+435
+00:14:52,650 --> 00:14:54,760
+Pigeons, for example, sound like this.
+
+436
+00:14:54,760 --> 00:14:56,160
+(pigeon flaps)
+
+437
+00:14:56,160 --> 00:14:58,530
+But with owls, there's
+an evolutionary pressure
+
+438
+00:14:58,530 --> 00:15:00,000
+to be as quiet as possible.
+
+439
+00:15:00,000 --> 00:15:02,823
+And as a result, their
+flight sounds like this.
+
+440
+00:15:04,470 --> 00:15:06,210
+For this reason, to crack the code,
+
+441
+00:15:06,210 --> 00:15:08,310
+Zipline actually did turn to nature.
+
+442
+00:15:08,310 --> 00:15:10,080
+- We studied the hummingbird
+a lot where you have-
+
+443
+00:15:10,080 --> 00:15:10,913
+- Oh sure.
+
+444
+00:15:10,913 --> 00:15:11,746
+- They have the worst case.
+
+445
+00:15:11,746 --> 00:15:12,780
+They're tiny, and they're really quiet.
+
+446
+00:15:12,780 --> 00:15:14,340
+They just like hover there.
+
+447
+00:15:14,340 --> 00:15:15,173
+You barely hear them.
+
+448
+00:15:15,173 --> 00:15:16,006
+- By the way, that's Keenan.
+
+449
+00:15:16,006 --> 00:15:17,310
+He's another Zipline co-founder.
+
+450
+00:15:17,310 --> 00:15:20,130
+And for your robotics nerds,
+he's the dude who invented ROS,
+
+451
+00:15:20,130 --> 00:15:22,830
+which is the open source
+software used by basically anyone
+
+452
+00:15:22,830 --> 00:15:24,810
+who wants to build anything robotic.
+
+453
+00:15:24,810 --> 00:15:26,460
+So in effort to try and
+visualize the secret
+
+454
+00:15:26,460 --> 00:15:29,130
+of their quiet propellers,
+in this graph, the area
+
+455
+00:15:29,130 --> 00:15:31,380
+under the curve could
+represent the energy from one
+
+456
+00:15:31,380 --> 00:15:33,810
+of those annoying
+high-pitched hobby drones,
+
+457
+00:15:33,810 --> 00:15:36,540
+where the closeness of these
+spikes is the high frequency
+
+458
+00:15:36,540 --> 00:15:38,460
+that's just sort of grating on your ears.
+
+459
+00:15:38,460 --> 00:15:40,380
+So after studying the
+hummingbird and designing
+
+460
+00:15:40,380 --> 00:15:43,290
+really wild-looking rotors
+like this, Zipline figured out
+
+461
+00:15:43,290 --> 00:15:46,170
+how to take those spikes
+and flatten them all out.
+
+462
+00:15:46,170 --> 00:15:48,233
+So while the extra weight means
+there's still more energy,
+
+463
+00:15:48,233 --> 00:15:51,150
+or area under the curve,
+getting rid of all the spikes,
+
+464
+00:15:51,150 --> 00:15:53,910
+means it's much more of a
+constant whooshing sound.
+
+465
+00:15:53,910 --> 00:15:55,980
+More like white noise
+that your brain just sort
+
+466
+00:15:55,980 --> 00:15:57,060
+of doesn't register.
+
+467
+00:15:57,060 --> 00:15:58,579
+They use the same quiet propeller approach
+
+468
+00:15:58,579 --> 00:16:00,600
+for their long range
+drones, as you could tell
+
+469
+00:16:00,600 --> 00:16:02,460
+from this doctor with an impeccable taste
+
+470
+00:16:02,460 --> 00:16:04,620
+in YouTube content who
+just wanted to say hi.
+
+471
+00:16:04,620 --> 00:16:06,504
+You've seen my videos,
+now you get to be in one.
+
+472
+00:16:06,504 --> 00:16:08,130
+(laughs)
+
+473
+00:16:08,130 --> 00:16:09,810
+Have you seen the planes fly over
+
+474
+00:16:09,810 --> 00:16:11,220
+and deliver the supplies here?
+
+475
+00:16:11,220 --> 00:16:15,720
+- I have not yet seen one come
+and deposit something here.
+
+476
+00:16:15,720 --> 00:16:16,680
+- That's amazing.
+
+477
+00:16:16,680 --> 00:16:19,222
+There was just 15
+deliveries in the last hour
+
+478
+00:16:19,222 --> 00:16:20,460
+- They're really quiet.
+
+479
+00:16:20,460 --> 00:16:23,400
+If I would have heard it,
+I would have, you know,
+
+480
+00:16:23,400 --> 00:16:24,233
+gone to see it.
+
+481
+00:16:24,233 --> 00:16:25,770
+- For my second question regarding safety.
+
+482
+00:16:25,770 --> 00:16:27,600
+Just like when sending something to Mars,
+
+483
+00:16:27,600 --> 00:16:30,000
+all their critical systems
+have backups on board.
+
+484
+00:16:30,000 --> 00:16:31,890
+In engineering, we call this redundancy.
+
+485
+00:16:31,890 --> 00:16:33,780
+And they even demonstrated
+for us how if one propeller
+
+486
+00:16:33,780 --> 00:16:36,450
+stops working, it could
+still fly, due in part
+
+487
+00:16:36,450 --> 00:16:38,850
+to the large back propeller
+that picks up the slack.
+
+488
+00:16:38,850 --> 00:16:41,040
+And that back propeller is
+pretty clever, by the way,
+
+489
+00:16:41,040 --> 00:16:43,260
+because it's what propels
+the drone forward as it moves
+
+490
+00:16:43,260 --> 00:16:44,100
+across town.
+
+491
+00:16:44,100 --> 00:16:46,620
+But then it turns down
+90 degrees to help steer
+
+492
+00:16:46,620 --> 00:16:49,410
+and create extra lift while
+it's stationary and dropping
+
+493
+00:16:49,410 --> 00:16:50,243
+down the droid.
+
+494
+00:16:50,243 --> 00:16:53,160
+In addition to the redundancy,
+a whole aircraft parachute
+
+495
+00:16:53,160 --> 00:16:55,620
+is automatically deployed
+if there's a problem
+
+496
+00:16:55,620 --> 00:16:58,680
+that's sensed, or if the drone
+just loses power altogether.
+
+497
+00:16:58,680 --> 00:17:00,633
+And because of their
+painstaking engineering efforts
+
+498
+00:17:00,633 --> 00:17:04,080
+it's worth noting, in the six
+years they've been operating
+
+499
+00:17:04,080 --> 00:17:06,600
+for those half a million
+flights, they've had exactly
+
+500
+00:17:06,600 --> 00:17:08,880
+zero incidents causing any injury.
+
+501
+00:17:08,880 --> 00:17:10,065
+As for my third bonus question
+
+502
+00:17:10,065 --> 00:17:11,653
+around how the drones get loaded up,
+
+503
+00:17:11,653 --> 00:17:13,779
+in the most simple case,
+something like a grocery store
+
+504
+00:17:13,779 --> 00:17:16,650
+could reserve some parking
+spots as a loading zone.
+
+505
+00:17:16,650 --> 00:17:18,323
+Or as one of the Zipline
+engineers told me-
+
+506
+00:17:18,323 --> 00:17:20,243
+- You can take a window
+from your local pharmacy
+
+507
+00:17:20,243 --> 00:17:22,380
+and turn it into this portal.
+
+508
+00:17:22,380 --> 00:17:24,180
+- So the droid would come down the chute,
+
+509
+00:17:24,180 --> 00:17:27,084
+then some ASAP items like
+these would get loaded inside,
+
+510
+00:17:27,084 --> 00:17:29,545
+then it goes back up the
+chute, into the drone,
+
+511
+00:17:29,545 --> 00:17:31,020
+and off for delivery.
+
+512
+00:17:31,020 --> 00:17:32,341
+For healthcare, if you were really sick,
+
+513
+00:17:32,341 --> 00:17:35,007
+and say, on a 15-minute
+video call with your doctor,
+
+514
+00:17:35,007 --> 00:17:37,950
+by the time the call was ending,
+your medications could be
+
+515
+00:17:37,950 --> 00:17:40,500
+on your back porch, so you
+don't have to leave your house.
+
+516
+00:17:40,500 --> 00:17:41,805
+You could also imagine how this could work
+
+517
+00:17:41,805 --> 00:17:44,760
+with a distribution center
+or a large retail store.
+
+518
+00:17:44,760 --> 00:17:46,560
+More than 90% of people in the US
+
+519
+00:17:46,560 --> 00:17:48,892
+live within 10 miles of
+a large retail store,
+
+520
+00:17:48,892 --> 00:17:51,223
+and Zipline drones conveniently can make
+
+521
+00:17:51,223 --> 00:17:54,030
+a 10-mile round trip while
+carrying up to eight pounds.
+
+522
+00:17:54,030 --> 00:17:55,470
+An additional win for the planet here
+
+523
+00:17:55,470 --> 00:17:58,020
+is you don't need to use all
+the cardboard to box it up,
+
+524
+00:17:58,020 --> 00:17:59,158
+because it doesn't have to survive
+
+525
+00:17:59,158 --> 00:18:01,350
+being shipped out on a big truck.
+
+526
+00:18:01,350 --> 00:18:02,531
+But this isn't just for big stores.
+
+527
+00:18:02,531 --> 00:18:05,370
+Your favorite local shop
+or restaurant can now
+
+528
+00:18:05,370 --> 00:18:07,980
+more easily afford to
+send a thing to your door
+
+529
+00:18:07,980 --> 00:18:09,664
+but at an ostensibly much lower cost
+
+530
+00:18:09,664 --> 00:18:13,440
+than a person driving a 3000
+pound car to drop it off.
+
+531
+00:18:13,440 --> 00:18:14,940
+And as soon as by the end of this year,
+
+532
+00:18:14,940 --> 00:18:18,090
+customers such as Sweetgreen
+will start delivering salads
+
+533
+00:18:18,090 --> 00:18:19,178
+straight to your backyard.
+
+534
+00:18:19,178 --> 00:18:21,054
+And not having packages
+left on front porches
+
+535
+00:18:21,054 --> 00:18:23,304
+is the worst news to hit
+the porch pirate community
+
+536
+00:18:23,304 --> 00:18:25,710
+since the invention of the glitter bomb.
+
+537
+00:18:25,710 --> 00:18:27,099
+- Aww, you (bleep).
+
+538
+00:18:27,099 --> 00:18:29,562
+(device sprays)
+
+539
+00:18:29,562 --> 00:18:30,930
+- Alright, all right, we (bleep) get it.
+
+540
+00:18:30,930 --> 00:18:31,763
+Okay.
+
+541
+00:18:31,763 --> 00:18:32,596
+- All right.
+
+542
+00:18:32,596 --> 00:18:33,840
+So if your mind isn't already blown
+
+543
+00:18:33,840 --> 00:18:36,480
+let me try one final
+time by planting a seed
+
+544
+00:18:36,480 --> 00:18:39,180
+for something we might see
+much further in the future.
+
+545
+00:18:39,180 --> 00:18:41,700
+And to be clear, this is
+not at all from Zipline.
+
+546
+00:18:41,700 --> 00:18:43,830
+It's just an idea that won't leave my head
+
+547
+00:18:43,830 --> 00:18:45,150
+after seeing all this.
+
+548
+00:18:45,150 --> 00:18:46,530
+Because it stands to reason,
+
+549
+00:18:46,530 --> 00:18:48,840
+if the system can work for packages,
+
+550
+00:18:48,840 --> 00:18:51,480
+it should be able to
+work for humans, right?
+
+551
+00:18:51,480 --> 00:18:53,520
+In other words, imagine a bigger drone.
+
+552
+00:18:53,520 --> 00:18:55,501
+Let's say it's an ambulance,
+with more powerful
+
+553
+00:18:55,501 --> 00:18:59,070
+but equally quiet propellers,
+parked so high up in the sky,
+
+554
+00:18:59,070 --> 00:19:00,240
+you can hardly see it.
+
+555
+00:19:00,240 --> 00:19:03,000
+Then it lowers the entire
+cockpit like the droid,
+
+556
+00:19:03,000 --> 00:19:05,580
+which could quietly touch
+down in your driveway.
+
+557
+00:19:05,580 --> 00:19:08,250
+So you hop in, or they
+put you in on the ground,
+
+558
+00:19:08,250 --> 00:19:11,400
+then it reels you in, so
+you can glide above roads
+
+559
+00:19:11,400 --> 00:19:13,770
+and traffic straight to your destination,
+
+560
+00:19:13,770 --> 00:19:16,530
+only to be dropped off
+safely in the same manner.
+
+561
+00:19:16,530 --> 00:19:18,361
+All right, so finally,
+I just wanna wrap up
+
+562
+00:19:18,361 --> 00:19:21,420
+with the coolest part
+of all of this by far.
+
+563
+00:19:21,420 --> 00:19:23,610
+The whole time we were
+there, kids would be lined up
+
+564
+00:19:23,610 --> 00:19:25,230
+at the fence to watch the drones
+
+565
+00:19:25,230 --> 00:19:27,810
+be launched and captured over and over.
+
+566
+00:19:27,810 --> 00:19:31,410
+In fact, one kid came up
+specifically wanting to show Abdul
+
+567
+00:19:31,410 --> 00:19:33,450
+what he built completely on his own.
+
+568
+00:19:33,450 --> 00:19:36,420
+And in that moment, it was
+impossible not to compare
+
+569
+00:19:36,420 --> 00:19:38,160
+the complexity of this build
+
+570
+00:19:38,160 --> 00:19:41,580
+to the simple milk carton
+version Abdul grew up making.
+
+571
+00:19:41,580 --> 00:19:45,179
+Because here you have Abdul
+who bears a scar on his head
+
+572
+00:19:45,179 --> 00:19:48,240
+from the same machete that
+killed his entire family
+
+573
+00:19:48,240 --> 00:19:51,330
+as a child, not only using
+his engineering knowledge
+
+574
+00:19:51,330 --> 00:19:54,420
+to save the lives of his
+people, but more importantly,
+
+575
+00:19:54,420 --> 00:19:57,066
+to inspire the next
+generation of problem solvers
+
+576
+00:19:57,066 --> 00:19:58,860
+to dream even bigger.
+
+577
+00:19:58,860 --> 00:20:00,653
+It's the type of thing
+that leaves you feeling
+
+578
+00:20:00,653 --> 00:20:03,569
+a little bit of that
+contagious Rwandan optimism
+
+579
+00:20:03,569 --> 00:20:06,077
+for the future and the
+incredible potential
+
+580
+00:20:06,077 --> 00:20:07,833
+of us mere humans.
+
+581
+00:20:11,460 --> 00:20:13,669
+In the future, your CrunchLabs box
+
+582
+00:20:13,669 --> 00:20:16,770
+just might come from the sky.
+
+583
+00:20:16,770 --> 00:20:18,120
+And the best part of Abdul's story
+
+584
+00:20:18,120 --> 00:20:20,340
+is how using the
+superpower of engineering,
+
+585
+00:20:20,340 --> 00:20:22,710
+they literally willed
+something into existence
+
+586
+00:20:22,710 --> 00:20:24,035
+that is now saving lives.
+
+587
+00:20:24,035 --> 00:20:25,577
+(cable zips)
+
+588
+00:20:25,577 --> 00:20:26,410
+(Mark hits the floor)
+
+589
+00:20:26,410 --> 00:20:29,190
+And as it says on the box,
+my goal with CrunchLabs
+
+590
+00:20:29,190 --> 00:20:31,710
+is to help you think like an engineer.
+
+591
+00:20:31,710 --> 00:20:33,600
+That means you know
+how to think critically
+
+592
+00:20:33,600 --> 00:20:36,180
+and break a problem down
+into manageable steps.
+
+593
+00:20:36,180 --> 00:20:38,940
+Thinking like an engineer makes
+you a better soccer player
+
+594
+00:20:38,940 --> 00:20:41,460
+or piano practicer or math studier,
+
+595
+00:20:41,460 --> 00:20:42,570
+because you're resilient.
+
+596
+00:20:42,570 --> 00:20:44,640
+And just like Abdul,
+you know the importance
+
+597
+00:20:44,640 --> 00:20:46,740
+of failing a bunch before you
+finally hit that breakthrough.
+
+598
+00:20:46,740 --> 00:20:48,089
+(goo explodes)
+
+599
+00:20:48,089 --> 00:20:49,020
+(kids yell)
+
+600
+00:20:49,020 --> 00:20:50,610
+So the way it works is every month,
+
+601
+00:20:50,610 --> 00:20:53,190
+a really fun toy comes in a box like this.
+
+602
+00:20:53,190 --> 00:20:55,200
+And when you open it,
+there's a link to a video
+
+603
+00:20:55,200 --> 00:20:57,720
+where you not only build it
+alongside me, but I teach you
+
+604
+00:20:57,720 --> 00:21:00,990
+all the juicy physics principles
+behind how the toy works.
+
+605
+00:21:00,990 --> 00:21:02,550
+And the best part of all is each month,
+
+606
+00:21:02,550 --> 00:21:05,400
+we randomly select one box
+to slip in a platinum ticket.
+
+607
+00:21:05,400 --> 00:21:06,780
+And if it happens to be your box-
+
+608
+00:21:06,780 --> 00:21:07,613
+- [Parent] Oh my gosh!
+
+609
+00:21:07,613 --> 00:21:09,954
+You won, buddy!
+- Oh my gosh!
+
+610
+00:21:09,954 --> 00:21:10,787
+(kid whoops)
+
+611
+00:21:10,787 --> 00:21:12,240
+- Then you're coming out
+right here to CrunchLabs
+
+612
+00:21:12,240 --> 00:21:14,040
+to design with me and my team for a day.
+
+613
+00:21:14,040 --> 00:21:16,080
+So if you wanna unlock
+the superpower of learning
+
+614
+00:21:16,080 --> 00:21:18,150
+to create and build
+whatever you could dream up,
+
+615
+00:21:18,150 --> 00:21:19,560
+use the link in the video description,
+
+616
+00:21:19,560 --> 00:21:21,480
+or go to CrunchLabs.com and order
+
+617
+00:21:21,480 --> 00:21:23,610
+your Build Box subscription today.
+
+618
+00:21:23,610 --> 00:21:24,524
+Thanks for watching.
+
+619
+00:21:24,524 --> 00:21:25,357
+(bell dings)
+
+620
+00:21:25,357 --> 00:21:27,690
+(logo pops)
+

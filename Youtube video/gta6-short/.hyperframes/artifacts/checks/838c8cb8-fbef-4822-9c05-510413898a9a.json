@@ -1,0 +1,269 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 17 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/djagade/Dhilip/Learning/gta6-short/compositions/captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 5
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 31.667,
+        "selector": "#ko-punch",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -48.6,
+          "top": 440.38,
+          "right": 1128.6,
+          "bottom": 1133.62,
+          "width": 1177.2,
+          "height": 693.24
+        },
+        "containerSelector": "#scene-ko > div:nth-of-type(1) > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 465,
+          "right": 1080,
+          "bottom": 1105,
+          "width": 1080,
+          "height": 640
+        },
+        "overflow": {
+          "left": 48.6,
+          "right": 48.6,
+          "top": 24.62,
+          "bottom": 28.62
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-ko.html",
+        "bbox": {
+          "x": -48.6,
+          "y": 440.38,
+          "width": 1177.2,
+          "height": 693.24
+        },
+        "firstSeen": 31.667,
+        "lastSeen": 35.889,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          31.667,
+          35.889
+        ]
+      }
+    ],
+    "duration": 38,
+    "samples": [
+      2.111,
+      6.333,
+      10.556,
+      14.778,
+      19,
+      23.222,
+      27.444,
+      31.667,
+      35.889
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 10,
+      "faces": 3
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.111,
+      10.556,
+      19,
+      27.444,
+      35.889
+    ],
+    "checked": 28,
+    "passed": 28
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"ACT 01 · THE DISRESPECT\" renders at 16 px for 18.75 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "ACT 01 · THE DISRESPECT",
+        "selector": "#bar-badge",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-bar.html",
+        "bbox": {
+          "x": 135,
+          "y": 493,
+          "width": 250.25,
+          "height": 21
+        },
+        "time": 0,
+        "times": [
+          0
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 18.75,
+        "elements": [
+          {
+            "selector": "#bar-badge",
+            "text": "ACT 01 · THE DISRESPECT",
+            "fontPx": 16,
+            "time": 0,
+            "seconds": 18.75
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"// GTA 6 · LEONIDA NIGHTS\" at 20 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "// GTA 6 · LEONIDA NIGHTS",
+        "selector": "#hook-phase-1 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook-header.html",
+        "bbox": {
+          "x": 120,
+          "y": 296.56,
+          "width": 360,
+          "height": 26
+        },
+        "time": 0,
+        "times": [
+          0,
+          18.875
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 18.75,
+        "elements": [
+          {
+            "selector": "#hook-phase-1 > div:nth-of-type(1)",
+            "text": "// GTA 6 · LEONIDA NIGHTS",
+            "fontPx": 20,
+            "time": 0,
+            "seconds": 18.75
+          },
+          {
+            "selector": "#hook-phase-2 > div:nth-of-type(1)",
+            "text": "// ROUND 1 · PARKING LOT",
+            "fontPx": 20,
+            "time": 18.875,
+            "seconds": 19.125
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"ACT 02 · OUTSIDE BRAWL\" renders at 16 px for 19.25 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "ACT 02 · OUTSIDE BRAWL",
+        "selector": "#ko-badge",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-ko.html",
+        "bbox": {
+          "x": 135,
+          "y": 493,
+          "width": 239.38,
+          "height": 21
+        },
+        "time": 18.75,
+        "times": [
+          18.75
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 19.25,
+        "elements": [
+          {
+            "selector": "#ko-badge",
+            "text": "ACT 02 · OUTSIDE BRAWL",
+            "fontPx": 16,
+            "time": 18.75,
+            "seconds": 19.25
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 304
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

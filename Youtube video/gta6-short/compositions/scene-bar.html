@@ -1,0 +1,83 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    .stage-box {
+      position: absolute;
+      left: 0;
+      top: 465px;
+      width: 1080px;
+      height: 640px;
+      overflow: hidden;
+      background: #000000;
+      border-top: 4px solid #c6f432;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+    }
+    .punch-wrap {
+      width: 100%;
+      height: 100%;
+      transform-origin: center center;
+    }
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .scrim-top {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 60px;
+      background: linear-gradient(180deg, rgba(9, 9, 11, 0.45) 0%, rgba(9, 9, 11, 0) 100%);
+      pointer-events: none;
+    }
+    .badge-live {
+      position: absolute;
+      left: 120px;
+      top: 486px;
+      padding: 6px 14px;
+      background: rgba(9, 9, 11, 0.82);
+      border: 1px solid rgba(198, 244, 50, 0.55);
+      border-radius: 999px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #c6f432;
+      z-index: 5;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-bar" data-width="1080" data-height="1920">
+    <div class="stage-box">
+      <div id="bar-punch" class="punch-wrap" data-layout-allow-overflow>
+        <video
+          id="bar-video"
+          class="clip"
+          src="assets/bar_confrontation.mp4"
+          data-start="0"
+          data-duration="18.7"
+          data-has-audio="true"
+        ></video>
+      </div>
+      <div class="scrim-top"></div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Instant jump punch-in when Lucia claps back ("Then hit yourself, b****")
+    tl.set("#bar-punch", { scale: 1 }, 0);
+    tl.set("#bar-punch", { scale: 1.11, y: -12 }, 12.15);
+    tl.set("#bar-punch", { scale: 1.0, y: 0 }, 14.3);
+    // Punch-in on Jason stepping up ("Been waitin' all night. Outside.")
+    tl.set("#bar-punch", { scale: 1.08 }, 16.0);
+    window.__timelines["scene-bar"] = tl;
+    tl.seek(0);
+  </script>
+</template>

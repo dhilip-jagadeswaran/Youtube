@@ -1,0 +1,143 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .cap-group {
+      position: absolute;
+      left: 120px;
+      top: 1126px;
+      width: 656px;
+      height: 116px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .cap-pill {
+      display: inline-block;
+      max-width: 656px;
+      padding: 14px 24px;
+      border-radius: 16px;
+      background: rgba(11, 11, 16, 0.92);
+      border: 2px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+      font-family: "Inter", sans-serif;
+      font-weight: 900;
+      font-size: 32px;
+      line-height: 1.18;
+      letter-spacing: -0.01em;
+      color: #ffffff;
+      text-align: left;
+      text-transform: uppercase;
+    }
+    .hi {
+      color: #c6f432;
+    }
+    .cta-pill {
+      background: #c6f432;
+      color: #09090b;
+      border-color: #c6f432;
+      font-size: 30px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <!-- Act 1: Bar Confrontation (0.0 -> 18.7s) -->
+    <div id="c0" class="cap-group clip" data-start="0.15" data-duration="2.05">
+      <div class="cap-pill">WHOOPS. <span class="hi">MAMMA MIA</span> BRO.</div>
+    </div>
+    <div id="c1" class="cap-group clip" data-start="2.2" data-duration="3.3">
+      <div class="cap-pill">HEY MARIO, <span class="hi">STEP OFF</span> THE TABLE!</div>
+    </div>
+    <div id="c2" class="cap-group clip" data-start="5.5" data-duration="1.6">
+      <div class="cap-pill"><span class="hi">CAPEESH?</span></div>
+    </div>
+    <div id="c3" class="cap-group clip" data-start="7.1" data-duration="1.4">
+      <div class="cap-pill">D-MAN, HUH?</div>
+    </div>
+    <div id="c4" class="cap-group clip" data-start="8.5" data-duration="1.8">
+      <div class="cap-pill">WHAT'S THE <span class="hi">D</span> STAND FOR?</div>
+    </div>
+    <div id="c5" class="cap-group clip" data-start="10.3" data-duration="2.0">
+      <div class="cap-pill">I'LL HIT ANYONE WHO <span class="hi">DESERVES IT</span></div>
+    </div>
+    <div id="c6" class="cap-group clip" data-start="12.3" data-duration="2.0">
+      <div class="cap-pill">THEN <span class="hi">HIT YOURSELF!</span></div>
+    </div>
+    <div id="c7" class="cap-group clip" data-start="14.3" data-duration="2.1">
+      <div class="cap-pill">LOU, LET ME <span class="hi">HANDLE THIS ONE</span></div>
+    </div>
+    <div id="c8" class="cap-group clip" data-start="16.4" data-duration="2.2">
+      <div class="cap-pill">BEEN WAITIN' ALL NIGHT. <span class="hi">OUTSIDE.</span></div>
+    </div>
+
+    <!-- Act 2: Outside Brawl & KO (18.7 -> 38.0s) -->
+    <div id="c9" class="cap-group clip" data-start="19.1" data-duration="2.3">
+      <div class="cap-pill">YOU SURE ABOUT THIS, <span class="hi">BATBOY?</span></div>
+    </div>
+    <div id="c10" class="cap-group clip" data-start="21.4" data-duration="2.5">
+      <div class="cap-pill"><span class="hi">LAY THIS LOSER OUT</span> QUICK!</div>
+    </div>
+    <div id="c11" class="cap-group clip" data-start="24.0" data-duration="2.8">
+      <div class="cap-pill">YOU GOT IT BABE! <span class="hi">WATCH HIS LEFT</span></div>
+    </div>
+    <div id="c12" class="cap-group clip" data-start="26.9" data-duration="3.3">
+      <div class="cap-pill">GET IT, <span class="hi">D-MAN!</span> COME ON!</div>
+    </div>
+    <div id="c13" class="cap-group clip" data-start="30.5" data-duration="2.7">
+      <div class="cap-pill"><span class="hi">NICE HANDS</span> BRO!</div>
+    </div>
+    <div id="c14" class="cap-group clip" data-start="33.4" data-duration="2.2">
+      <div class="cap-pill">YOU GOT <span class="hi">KNOCKED OUT!</span></div>
+    </div>
+    <div id="c15" class="cap-group clip" data-start="35.7" data-duration="1.1">
+      <div class="cap-pill"><span class="hi">ANYONE ELSE?</span></div>
+    </div>
+    <div id="c16" class="cap-group clip" data-start="36.8" data-duration="1.2">
+      <div class="cap-pill cta-pill">WHO'S HYPED FOR GTA 6? COMMENT!</div>
+    </div>
+  </div>
+
+  <script>
+    const cues = [
+      ["#c0", 0.15, 2.2],
+      ["#c1", 2.2, 5.5],
+      ["#c2", 5.5, 7.1],
+      ["#c3", 7.1, 8.5],
+      ["#c4", 8.5, 10.3],
+      ["#c5", 10.3, 12.3],
+      ["#c6", 12.3, 14.3],
+      ["#c7", 14.3, 16.4],
+      ["#c8", 16.4, 18.6],
+      ["#c9", 19.1, 21.4],
+      ["#c10", 21.4, 23.9],
+      ["#c11", 24.0, 26.8],
+      ["#c12", 26.9, 30.2],
+      ["#c13", 30.5, 33.2],
+      ["#c14", 33.4, 35.6],
+      ["#c15", 35.7, 36.8],
+      ["#c16", 36.8, 38.0],
+    ];
+
+    const tl = gsap.timeline({ paused: true });
+    for (const [sel, start, end] of cues) {
+      tl.set(sel, { visibility: "visible" }, start);
+      tl.fromTo(
+        sel,
+        { opacity: 0, scale: 0.92 },
+        { opacity: 1, scale: 1, duration: 0.1, ease: "power2.out" },
+        start
+      );
+      if (end < 38.0) {
+        tl.to(sel, { opacity: 0, duration: 0.08, ease: "power2.in" }, end - 0.08);
+        tl.set(sel, { opacity: 0, visibility: "hidden" }, end);
+      }
+    }
+    window.__timelines["captions"] = tl;
+    tl.seek(0);
+  </script>
+</template>

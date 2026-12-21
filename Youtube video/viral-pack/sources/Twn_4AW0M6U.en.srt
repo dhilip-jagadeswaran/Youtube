@@ -1,0 +1,2241 @@
+1
+00:00:00,000 --> 00:00:02,416
+This is a friendly
+robot that's impossible to beat
+
+2
+00:00:02,416 --> 00:00:03,416
+at rock, paper, scissors.
+
+3
+00:00:03,416 --> 00:00:06,791
+This is an infinite slinky
+staircase that can run for days.
+
+4
+00:00:06,791 --> 00:00:09,541
+And this is basically
+a room temperature ice rink.
+
+5
+00:00:09,541 --> 00:00:12,166
+Today we're not only going to countdown
+ten of the coolest things
+
+6
+00:00:12,166 --> 00:00:13,875
+we've built at CrunchLabs
+over the past year.
+
+7
+00:00:13,875 --> 00:00:16,041
+But we’re going to also break down
+the science of how they work,
+
+8
+00:00:16,041 --> 00:00:18,833
+and even show how you can easily
+recreate a few of them yourself.
+
+9
+00:00:18,833 --> 00:00:20,083
+Starting off at number ten,
+
+10
+00:00:20,083 --> 00:00:22,166
+when you need to let 
+everyone know it's lunchtime,
+
+11
+00:00:22,166 --> 00:00:23,875
+Typically,
+you'll have something like this
+
+12
+00:00:25,208 --> 00:00:25,958
+but that's boring
+
+13
+00:00:25,958 --> 00:00:27,791
+So we replaced it with this
+
+14
+00:00:27,791 --> 00:00:30,375
+a choir of 22 screaming
+chicken heads.
+
+15
+00:00:30,375 --> 00:00:31,333
+It's long been established
+
+16
+00:00:31,333 --> 00:00:33,208
+that if you ever see these 
+in a bin at a store,
+
+17
+00:00:33,208 --> 00:00:34,916
+after you apply a little pressure
+
+18
+00:00:37,333 --> 00:00:39,375
+it will yield amazing results.
+
+19
+00:00:44,333 --> 00:00:45,208
+beautiful
+
+20
+00:00:45,208 --> 00:00:46,416
+Now to find out why...
+
+21
+00:00:46,416 --> 00:00:47,875
+We just need to take a look inside.
+
+22
+00:00:48,208 --> 00:00:49,958
+And when you do, you'll find this.
+
+23
+00:00:49,958 --> 00:00:52,958
+It's basically just a kazoo
+or one of those party blowers.
+
+24
+00:00:52,958 --> 00:00:54,333
+So after squeezing the chicken,
+
+25
+00:00:54,833 --> 00:00:57,083
+it expands
+back to its original shape,
+
+26
+00:00:57,083 --> 00:01:00,333
+which pulls air over this
+diaphragm, causing it to vibrate
+
+27
+00:01:00,333 --> 00:01:02,583
+and make that terrible,
+terrible noise.
+
+28
+00:01:03,375 --> 00:01:05,958
+So then if you just hook up all 22
+to an airline
+
+29
+00:01:05,958 --> 00:01:08,708
+pressurized at 100 p.s.i,
+then you turn this valve...
+
+30
+00:01:11,500 --> 00:01:12,541
+Everyone knows
+
+31
+00:01:14,958 --> 00:01:16,458
+It’s lunchtime!
+
+32
+00:01:19,375 --> 00:01:20,208
+Coming in at number nine.
+
+33
+00:01:20,208 --> 00:01:21,916
+If you happen to discover
+a platinum ticket
+
+34
+00:01:21,916 --> 00:01:22,916
+in your CrunchLabs box,
+
+35
+00:01:22,916 --> 00:01:24,833
+securing you a trip out to CrunchLabs
+
+36
+00:01:26,208 --> 00:01:28,541
+Well, then it's very likely
+our own Science Bob
+
+37
+00:01:28,541 --> 00:01:30,916
+will show off his fancy
+deflagration tube.
+
+38
+00:01:30,916 --> 00:01:33,416
+Basically, you load in some gas
+and then ignite it, and it
+
+39
+00:01:33,416 --> 00:01:37,208
+creates a slow moving wave of fire
+that spreads because of heat.
+
+40
+00:01:37,208 --> 00:01:39,333
+And we call that
+a deflagration wave.
+
+41
+00:01:40,125 --> 00:01:42,750
+And once it's almost done
+tracing all through the tubes,
+
+42
+00:01:42,750 --> 00:01:45,416
+it approaches the end here,
+where the gas and flame mix
+
+43
+00:01:45,416 --> 00:01:47,583
+with the oxygen,
+making a small explosion.
+
+44
+00:01:47,583 --> 00:01:50,750
+And since the bottle is in the way
+of the quickly expanding gas,
+
+45
+00:01:51,250 --> 00:01:52,666
+it goes along for the ride.
+
+46
+00:01:52,666 --> 00:01:53,583
+Bullseye!
+
+47
+00:01:53,583 --> 00:01:55,125
+Now that’s only the first two
+
+48
+00:01:55,125 --> 00:01:56,458
+of our countdown to number one
+
+49
+00:01:56,458 --> 00:01:59,125
+But number eight is where things
+really start to get interesting.
+
+50
+00:01:59,125 --> 00:02:01,833
+Because if you take 3.5
+million airsoft BBs
+
+51
+00:02:01,833 --> 00:02:03,291
+it swallows you
+
+52
+00:02:03,291 --> 00:02:04,708
+and then knock them over
+
+53
+00:02:07,916 --> 00:02:10,375
+You basically
+make a room temperature ice rink
+
+54
+00:02:11,208 --> 00:02:14,625
+This was honestly the most slippery
+surface I've ever stood on.
+
+55
+00:02:14,625 --> 00:02:15,625
+Isn’t it trippy??
+
+56
+00:02:15,625 --> 00:02:16,625
+This is crazy.
+
+57
+00:02:16,625 --> 00:02:19,291
+as you can see here, 
+it’s almost completely frictionless
+
+58
+00:02:19,291 --> 00:02:21,791
+Even more slippery than ice
+
+59
+00:02:22,375 --> 00:02:24,708
+Which means it should 
+be perfect for skating
+
+60
+00:02:34,250 --> 00:02:37,125
+And while surfing, skating, and bowling
+
+61
+00:02:38,958 --> 00:02:41,791
+it was ultimately so hard
+for us to keep our footing
+
+62
+00:02:45,458 --> 00:02:46,750
+There’s like no way to stop
+
+63
+00:02:46,750 --> 00:02:48,750
+We decided to call in a Pro
+
+64
+00:02:50,250 --> 00:02:51,041
+This is Anna
+
+65
+00:02:52,625 --> 00:02:56,125
+And she’s a ten-year-old skateboard 
+competition winning legend
+
+66
+00:02:57,958 --> 00:02:58,958
+Are you doing a shove?
+
+67
+00:02:58,958 --> 00:03:00,541
+I was doing a kickflip, obviously.
+
+68
+00:03:00,541 --> 00:03:00,875
+Oh.
+
+69
+00:03:00,875 --> 00:03:01,416
+*snort giggle*
+
+70
+00:03:02,208 --> 00:03:04,875
+And she absolutely dominated the BB Floor
+
+71
+00:03:04,875 --> 00:03:05,583
+Hey!
+
+72
+00:03:05,583 --> 00:03:07,583
+But, could she pull off the impossible jump?
+
+73
+00:03:15,000 --> 00:03:17,625
+Ow... I think I broke all my bones
+
+74
+00:03:17,791 --> 00:03:19,333
+Now, what makes Anna so great
+
+75
+00:03:23,666 --> 00:03:24,333
+Oopsie
+
+76
+00:03:24,333 --> 00:03:26,083
+is that she’s incredibly tenacious
+
+77
+00:03:26,083 --> 00:03:27,625
+Can I still land it or no?
+
+78
+00:03:27,625 --> 00:03:28,916
+And she never gives up
+
+79
+00:03:28,916 --> 00:03:31,916
+so before she take her
+final shot at nailing this trick
+
+80
+00:03:32,125 --> 00:03:35,958
+We need to discuss the science
+behind this room-temperature ice rink
+
+81
+00:03:35,958 --> 00:03:36,666
+Because intuitively,
+
+82
+00:03:36,666 --> 00:03:39,666
+it should make sense why
+this blue ocean is so frictionless.
+
+83
+00:03:39,666 --> 00:03:42,291
+Because any given BB rolls
+smoothly on the ground
+
+84
+00:03:42,291 --> 00:03:44,958
+and your foot rolls
+smoothly on top of the BB,
+
+85
+00:03:44,958 --> 00:03:47,333
+so when you have hundreds
+of these underneath you
+
+86
+00:03:47,333 --> 00:03:48,583
+it's like you have hundreds
+
+87
+00:03:48,583 --> 00:03:51,666
+of perfect wheels
+to slide you in any direction.
+
+88
+00:03:51,666 --> 00:03:53,625
+And what's really cool is
+if you take the floor
+
+89
+00:03:53,625 --> 00:03:54,875
+and replace it with metal,
+
+90
+00:03:54,875 --> 00:03:57,583
+and then take your foot
+and also replace it with metal,
+
+91
+00:03:57,583 --> 00:03:58,875
+then you just connect the top
+
+92
+00:03:58,875 --> 00:04:01,750
+surface to itself like this,
+and the bottom surface to itself
+
+93
+00:04:01,750 --> 00:04:02,583
+like this.
+
+94
+00:04:02,583 --> 00:04:05,166
+Well, now they'll still slide
+relative to each other.
+
+95
+00:04:05,166 --> 00:04:07,625
+Just as good as my foot
+does with the floor.
+
+96
+00:04:07,625 --> 00:04:10,125
+And this is exactly how ball
+bearings work.
+
+97
+00:04:10,125 --> 00:04:11,916
+And besides
+being just in your fidget spinner,
+
+98
+00:04:11,916 --> 00:04:13,750
+ball bearings are everywhere.
+
+99
+00:04:13,750 --> 00:04:14,416
+They're in your bike,
+
+100
+00:04:14,416 --> 00:04:16,583
+skateboard and roller blade wheels
+
+101
+00:04:16,583 --> 00:04:18,541
+where the wheels
+connect with the axles.
+
+102
+00:04:18,541 --> 00:04:20,416
+You’ll also find them
+in aircraft engines
+
+103
+00:04:20,416 --> 00:04:21,166
+washing machines
+
+104
+00:04:21,166 --> 00:04:22,375
+and a bunch of other tools
+
+105
+00:04:22,375 --> 00:04:24,458
+pretty much anything you see that rotates
+
+106
+00:04:24,458 --> 00:04:26,708
+where smooth low-friction is required
+
+107
+00:04:26,708 --> 00:04:29,541
+will have ball bearings
+that work just like this floor.
+
+108
+00:04:29,541 --> 00:04:31,416
+Another really cool thing
+we discovered
+
+109
+00:04:31,416 --> 00:04:33,250
+is that when you interact
+with all the BBs,
+
+110
+00:04:33,250 --> 00:04:36,625
+they almost behave like water would,
+even though they're totally dry.
+
+111
+00:04:36,625 --> 00:04:37,791
+And this actually makes sense.
+
+112
+00:04:37,791 --> 00:04:39,208
+And it's
+sort of what you would expect,
+
+113
+00:04:39,208 --> 00:04:41,291
+because when computers
+have to simulate water
+
+114
+00:04:41,291 --> 00:04:43,291
+in order to predict
+how the water would interact,
+
+115
+00:04:43,291 --> 00:04:45,583
+they break it down into particles
+like this.
+
+116
+00:04:45,583 --> 00:04:46,708
+And although it's not a perfect
+
+117
+00:04:46,708 --> 00:04:50,625
+1 to 1 match for a bunch of actual
+physical BBs, they are governed
+
+118
+00:04:50,625 --> 00:04:53,750
+by many of the same forces, so they
+end up looking very similar.
+
+119
+00:04:53,750 --> 00:04:56,458
+Now back to Anna, who didn’t dissapoint
+
+120
+00:05:09,791 --> 00:05:12,333
+WheeeEEEeeeeEEEeeee
+
+121
+00:05:12,333 --> 00:05:13,916
+Now that we’d all
+survived number 8
+
+122
+00:05:14,875 --> 00:05:15,541
+I’m dead
+
+123
+00:05:15,541 --> 00:05:17,625
+Coming in at number
+seven are these chairs.
+
+124
+00:05:17,625 --> 00:05:20,625
+But what makes them really cool is
+they're made from one single sheet
+
+125
+00:05:20,625 --> 00:05:21,958
+of continuous plywood.
+
+126
+00:05:21,958 --> 00:05:23,916
+So you start with the sheet
+of plywood like this.
+
+127
+00:05:23,916 --> 00:05:25,083
+then you give it a paint job.
+
+128
+00:05:25,083 --> 00:05:25,875
+Then you place it on a
+
+129
+00:05:25,875 --> 00:05:28,416
+CNC router machine,
+and you have it cut into this
+
+130
+00:05:28,416 --> 00:05:29,750
+very specific pattern.
+
+131
+00:05:29,750 --> 00:05:31,791
+And after that,
+you just take out the middle part
+
+132
+00:05:31,791 --> 00:05:35,291
+and then fold it
+into an actual functional chair.
+
+133
+00:05:35,291 --> 00:05:36,291
+Now, it's weird to think of
+
+134
+00:05:36,291 --> 00:05:39,208
+wood as foldable and bendy,
+but this is another example
+
+135
+00:05:39,208 --> 00:05:40,375
+of a compliant mechanism,
+
+136
+00:05:40,375 --> 00:05:42,166
+which as you recall
+from my world's smallest
+
+137
+00:05:42,166 --> 00:05:42,875
+Nerf gun video, is
+
+138
+00:05:42,875 --> 00:05:45,416
+when you could take advantage
+of the fact that even solid
+
+139
+00:05:45,416 --> 00:05:48,541
+materials can flex and bend
+if you give them the right shape.
+
+140
+00:05:48,541 --> 00:05:50,458
+And just like with the world's
+smallest Nerf gun,
+
+141
+00:05:50,458 --> 00:05:53,625
+this chair was designed in the BYU
+Compliant Mechanisms Lab.
+
+142
+00:05:53,625 --> 00:05:55,833
+and there's a 3D printable file
+in the video description
+
+143
+00:05:55,833 --> 00:05:59,166
+if you want to assemble your own mini
+single part foldable chair.
+
+144
+00:05:59,166 --> 00:06:00,250
+Now, number six is
+
+145
+00:06:00,250 --> 00:06:01,875
+your key to being 
+the coolest person
+
+146
+00:06:01,875 --> 00:06:03,416
+at your end of summer block party.
+
+147
+00:06:03,416 --> 00:06:04,083
+Because right here,
+
+148
+00:06:04,083 --> 00:06:06,333
+you've got a vinyl tube
+that's ready to spit out water
+
+149
+00:06:06,333 --> 00:06:08,333
+and it's connected to 
+a subwoofer speaker.
+
+150
+00:06:08,333 --> 00:06:10,416
+So now if you turn on the subwoofer
+at 30Hz,
+
+151
+00:06:10,416 --> 00:06:11,625
+which means it's vibrating
+
+152
+00:06:11,625 --> 00:06:13,791
+up and down 30 times per second,
+
+153
+00:06:13,791 --> 00:06:16,958
+it wiggles the tube up and down
+at 30 times per second.
+
+154
+00:06:16,958 --> 00:06:18,291
+But then if you set your phone
+camera
+
+155
+00:06:18,291 --> 00:06:20,333
+to record at 30 frames per second,
+
+156
+00:06:20,333 --> 00:06:22,833
+it makes the motion
+virtually undetectable
+
+157
+00:06:22,833 --> 00:06:25,500
+So when you squirt some water
+through the tube and start the speaker
+
+158
+00:06:25,500 --> 00:06:28,541
+your camera is only taking pictures
+when the wave is at
+
+159
+00:06:28,541 --> 00:06:31,333
+this exact position
+every 1/30 of a second.
+
+160
+00:06:31,333 --> 00:06:34,875
+So when you play it back, it looks
+like it's a frozen wave of water.
+
+161
+00:06:34,875 --> 00:06:37,041
+Now what's cool is
+if you change the subwoofer
+
+162
+00:06:37,041 --> 00:06:40,750
+frequency to say, 31Hz or 31 times
+per second,
+
+163
+00:06:40,750 --> 00:06:43,291
+now every 1/30 of a second,
+the picture of the water wave
+
+164
+00:06:43,291 --> 00:06:45,166
+is just a little further forward,
+
+165
+00:06:45,166 --> 00:06:46,833
+so it makes it look like
+the wave of water
+
+166
+00:06:46,833 --> 00:06:48,416
+is slowly traveling forward.
+
+167
+00:06:48,416 --> 00:06:50,166
+and of course reducing the frequency
+
+168
+00:06:50,166 --> 00:06:51,458
+and of course reducing the frequency
+has the opposite effect.
+
+169
+00:06:51,458 --> 00:06:52,291
+And if you're smart about it,
+
+170
+00:06:52,291 --> 00:06:53,458
+this can make
+you look like an absolute wizard.
+
+171
+00:06:53,458 --> 00:06:55,458
+this can make
+you look like an absolute wizard.
+
+172
+00:06:55,458 --> 00:06:57,916
+But if you can use one speaker
+to make the wave go up and down.
+
+173
+00:06:57,916 --> 00:07:00,250
+Theoretically,
+if you had a second speaker
+
+174
+00:07:00,250 --> 00:07:00,375
+and you made the wave
+go side to side,
+
+175
+00:07:00,375 --> 00:07:02,000
+and you made the wave
+go side to side,
+
+176
+00:07:02,000 --> 00:07:02,083
+and you made the wave
+go side to side,
+
+177
+00:07:02,083 --> 00:07:04,708
+the combination
+should give you a spiral.
+
+178
+00:07:04,708 --> 00:07:06,916
+And sure enough, it actually does.
+
+179
+00:07:06,916 --> 00:07:10,583
+Now all that's left is to just play
+a sick beat to celebrate the W.
+
+180
+00:07:33,291 --> 00:07:34,250
+Now, this is sort of an
+
+181
+00:07:34,250 --> 00:07:36,125
+extensive setup,
+but what's really cool
+
+182
+00:07:36,125 --> 00:07:38,708
+is you can make a very simple version
+of this yourself.
+
+183
+00:07:38,708 --> 00:07:41,666
+And all you'll need is a hose,
+some tape and a cordless drill.
+
+184
+00:07:41,666 --> 00:07:42,375
+and a bit
+
+185
+00:07:42,375 --> 00:07:44,208
+Start by folding the tape into a flag
+
+186
+00:07:44,208 --> 00:07:45,625
+to provide an offset weight
+
+187
+00:07:45,625 --> 00:07:46,500
+then secure the hose
+
+188
+00:07:46,500 --> 00:07:47,666
+to the bottom of the cordless drill
+
+189
+00:07:47,666 --> 00:07:49,041
+and then turn them both on
+
+190
+00:07:49,041 --> 00:07:51,750
+you’ll find the natural vibrations
+of the spinning drill
+
+191
+00:07:51,750 --> 00:07:54,333
+cause the hose tip to rotate
+in a circle
+
+192
+00:07:54,333 --> 00:07:56,916
+near the magical 30 times
+per second rate,
+
+193
+00:07:56,916 --> 00:07:58,791
+and then changing the speed
+of the drill slightly
+
+194
+00:07:58,791 --> 00:08:00,458
+with the trigger
+will cause the wave
+
+195
+00:08:00,458 --> 00:08:01,708
+to change directions.
+
+196
+00:08:01,708 --> 00:08:03,583
+Honestly, how cool is this?
+
+197
+00:08:03,583 --> 00:08:05,375
+Now, a lot of people confuse
+what you're seeing here
+
+198
+00:08:05,375 --> 00:08:06,583
+with a really cool phenomenon
+
+199
+00:08:06,583 --> 00:08:08,916
+called laminar flow,
+but they're different.
+
+200
+00:08:08,916 --> 00:08:10,708
+Because this is laminar flow.
+
+201
+00:08:10,708 --> 00:08:13,875
+it’s when the layers of a fluid interact
+by sliding over one another
+
+202
+00:08:13,875 --> 00:08:15,166
+in a predictable pattern
+
+203
+00:08:15,166 --> 00:08:17,375
+instead of going
+turbulent and unpredictable.
+
+204
+00:08:17,375 --> 00:08:19,666
+The big difference is what you see,
+what the speaker is
+
+205
+00:08:19,666 --> 00:08:21,458
+only impressive
+through the camera feed,
+
+206
+00:08:21,458 --> 00:08:23,500
+because the frame rate matches
+with the wiggle rate,
+
+207
+00:08:23,500 --> 00:08:27,750
+but with laminar flow it looks cool
+even real-time with your own eyes.
+
+208
+00:08:27,750 --> 00:08:29,041
+And once again, the good news is
+
+209
+00:08:29,041 --> 00:08:31,250
+you can make a simple version
+of this yourself too.
+
+210
+00:08:31,250 --> 00:08:32,791
+If you just get a balloon
+like this, fill it with water,
+
+211
+00:08:32,791 --> 00:08:33,666
+If you just get a balloon
+like this, fill it with water,
+
+212
+00:08:33,666 --> 00:08:33,708
+If you just get a balloon
+like this, fill it with water,
+
+213
+00:08:33,708 --> 00:08:35,875
+tape a tic-tac-toe square like this
+
+214
+00:08:35,875 --> 00:08:37,625
+and then give it a good cut 
+right in the middle
+
+215
+00:08:37,625 --> 00:08:38,583
+and as you can see here
+
+216
+00:08:38,583 --> 00:08:40,666
+even with these
+really simple materials
+
+217
+00:08:40,666 --> 00:08:42,416
+it looks like total magic
+
+218
+00:08:42,416 --> 00:08:44,208
+The next two inventions are pretty quick
+and simple.
+
+219
+00:08:44,208 --> 00:08:46,041
+Before
+we make it to our final three
+
+220
+00:08:46,041 --> 00:08:47,500
+absolute bangers
+
+221
+00:08:47,500 --> 00:08:48,625
+starting first at number five
+
+222
+00:08:48,625 --> 00:08:50,500
+with this heavily modified Roomba.
+
+223
+00:08:50,500 --> 00:08:51,291
+Because every single month
+
+224
+00:08:51,291 --> 00:08:54,500
+we place a platinum ticket inside
+one CrunchLabs Build Box.
+
+225
+00:08:54,500 --> 00:08:55,916
+And if yours has it.
+I got it!
+
+226
+00:08:55,916 --> 00:08:58,125
+You're coming out here to CrunchLabs in person.
+
+227
+00:08:58,125 --> 00:08:59,791
+And while you're here, it's
+very likely
+
+228
+00:08:59,791 --> 00:09:02,625
+we'll have a very fun, epic
+Nerf gun battle.
+
+229
+00:09:08,416 --> 00:09:12,541
+What's not so fun, however, is the
+epic cleanup required afterwards.
+
+230
+00:09:12,541 --> 00:09:14,083
+But why clean up a mess
+
+231
+00:09:14,833 --> 00:09:17,458
+when you could just
+invent a robot to do it for you?
+
+232
+00:09:17,458 --> 00:09:18,458
+So by taking the front
+
+233
+00:09:18,458 --> 00:09:21,583
+of one of these acorn picker uppers
+and 3D printing an attachment
+
+234
+00:09:21,583 --> 00:09:24,750
+to secure it to a Roomba, things
+get much, much easier.
+
+235
+00:09:24,750 --> 00:09:26,250
+So with only the occasional empty
+
+236
+00:09:26,250 --> 00:09:28,125
+of the chamber,
+I could spend my time
+
+237
+00:09:28,125 --> 00:09:30,333
+working on coming up
+with other ideas
+
+238
+00:09:30,333 --> 00:09:33,166
+Ideas like number 4, because over the years
+
+239
+00:09:33,166 --> 00:09:34,833
+myself and CrunchLabs have received
+
+240
+00:09:34,833 --> 00:09:36,833
+a few awards,
+and it feels too weird
+
+241
+00:09:36,833 --> 00:09:39,333
+to put them on display in
+the front lobby in a trophy case.
+
+242
+00:09:39,333 --> 00:09:42,791
+But it also seems disrespectful
+just to leave them in a dusty bin.
+
+243
+00:09:42,791 --> 00:09:44,833
+So the middle ground is
+if you stand right here
+
+244
+00:09:44,833 --> 00:09:46,333
+and pull this unmarked handle
+
+245
+00:09:46,333 --> 00:09:48,708
+it uses a 6 to 1 mechanical 
+advantage pully system
+
+246
+00:09:48,708 --> 00:09:51,291
+to rotate this mirror 
+45 degrees into place.
+
+247
+00:09:51,291 --> 00:09:53,208
+And now,
+if you just so happen to look up
+
+248
+00:09:53,208 --> 00:09:56,791
+standing only in this exact spot,
+you can admire the hardware.
+
+249
+00:09:56,791 --> 00:09:58,541
+And that brings us
+to the final three,
+
+250
+00:09:58,541 --> 00:10:02,500
+starting with Simon, one of the
+most beloved games of my childhood.
+
+251
+00:10:02,500 --> 00:10:04,166
+Basically,
+it lights up one of these pads
+
+252
+00:10:04,166 --> 00:10:07,291
+and then you just have to repeat it
+back by pressing the same pad.
+
+253
+00:10:07,958 --> 00:10:10,250
+And that's easy enough,
+but each time it adds
+
+254
+00:10:10,250 --> 00:10:13,291
+another pad to the pattern,
+which just not so bad at first,
+
+255
+00:10:13,291 --> 00:10:16,333
+but then it starts to add more
+and more and get faster and faster.
+
+256
+00:10:19,333 --> 00:10:20,166
+DANG IT!
+
+257
+00:10:20,166 --> 00:10:21,958
+just as frustrating as I remember.
+
+258
+00:10:21,958 --> 00:10:25,500
+I think the furthest I ever me
+as a kid was like level 13.
+
+259
+00:10:25,500 --> 00:10:27,833
+But lucky for me, I'm
+now an engineer,
+
+260
+00:10:27,833 --> 00:10:30,708
+which means I have
+a very particular set of skills.
+
+261
+00:10:30,708 --> 00:10:33,916
+Skills I have acquired
+over a very long career,
+
+262
+00:10:33,916 --> 00:10:37,500
+skills that make me a nightmare
+for games like these.
+
+263
+00:10:37,500 --> 00:10:40,750
+So if we place Simon right here
+and then take some inspiration
+
+264
+00:10:40,750 --> 00:10:42,541
+from this incredible
+cockroach trap,
+
+265
+00:10:44,458 --> 00:10:46,833
+we can add four posts
+around the perimeter,
+
+266
+00:10:46,833 --> 00:10:48,291
+each with their own drumstick,
+
+267
+00:10:48,291 --> 00:10:50,458
+rubber hand and 
+high-torque servo motor.
+
+268
+00:10:50,458 --> 00:10:53,541
+So these can be our pad smashers,
+but now they need to know
+
+269
+00:10:53,541 --> 00:10:55,250
+which pads to smash.
+
+270
+00:10:55,250 --> 00:10:57,125
+For that,
+we've just got a simple webcam here
+
+271
+00:10:57,125 --> 00:10:59,833
+that runs a Python script
+from a Raspberry Pi,
+
+272
+00:10:59,833 --> 00:11:01,666
+and it ignores everything
+in the camera
+
+273
+00:11:01,666 --> 00:11:03,875
+field of view
+except for these four small
+
+274
+00:11:03,875 --> 00:11:06,000
+rectangular portions
+where the bulbs are.
+
+275
+00:11:06,000 --> 00:11:08,125
+And so when the color
+suddenly intensifies
+
+276
+00:11:08,125 --> 00:11:10,083
+in any one of those rectangles,
+you know,
+
+277
+00:11:10,083 --> 00:11:12,125
+that's the pad
+that needs to be hit.
+
+278
+00:11:12,125 --> 00:11:15,041
+So once you store those pad hits 
+in memory to be played back
+
+279
+00:11:15,041 --> 00:11:16,958
+the game becomes really easy
+
+280
+00:11:18,083 --> 00:11:20,291
+Like, violently easy
+
+281
+00:11:20,291 --> 00:11:20,791
+Here we go.
+
+282
+00:11:20,791 --> 00:11:22,541
+So now, all we had to do
+
+283
+00:11:22,958 --> 00:11:23,416
+Good
+
+284
+00:11:23,416 --> 00:11:25,791
+is get through all 32 levels of Simon
+
+285
+00:11:25,791 --> 00:11:26,666
+level three
+
+286
+00:11:26,666 --> 00:11:27,583
+bring your A-Game
+
+287
+00:11:27,583 --> 00:11:31,750
+and while 32 seems like a random
+number of levels, there’s actually a reason for it
+
+288
+00:11:31,750 --> 00:11:34,041
+It turns out, in 1978
+when this game was made,
+
+289
+00:11:34,041 --> 00:11:35,291
+bits were expensive.
+
+290
+00:11:35,291 --> 00:11:39,083
+and the number 32 is the exact 
+highest number you can count to in Binary
+
+291
+00:11:39,083 --> 00:11:41,250
+if you only have 5 bits to spare
+
+292
+00:11:41,250 --> 00:11:42,458
+after 5 minutes
+
+293
+00:11:42,458 --> 00:11:45,291
+we’re half way there, so while
+my pad smashing robot
+
+294
+00:11:45,291 --> 00:11:47,541
+avenges all my childhood losses
+
+295
+00:11:47,541 --> 00:11:48,916
+I just want to point out,
+
+296
+00:11:48,916 --> 00:11:51,625
+just like all the things
+you've seen in this video so far,
+
+297
+00:11:51,625 --> 00:11:54,625
+my favorite thing
+about thinking like an engineer is
+
+298
+00:11:54,625 --> 00:11:57,041
+you can basically make
+whatever you can dream up.
+
+299
+00:12:02,000 --> 00:12:04,041
+And if you want to start developing
+this skill yourself,
+
+300
+00:12:04,041 --> 00:12:05,416
+CrunchLabs has you covered
+
+301
+00:12:05,416 --> 00:12:07,583
+because for kids we've got Build Box
+
+302
+00:12:07,583 --> 00:12:09,916
+and then for teens and adults,
+we've got Hack Pack.
+
+303
+00:12:09,916 --> 00:12:10,625
+In both cases,
+
+304
+00:12:10,625 --> 00:12:12,208
+they get delivered
+right to your door where
+
+305
+00:12:12,208 --> 00:12:13,416
+we build them together and learn
+
+306
+00:12:13,416 --> 00:12:15,458
+all the really cool physics
+that make them work.
+
+307
+00:12:15,458 --> 00:12:18,083
+Plus all the fundamental tools
+you need in your toolkit
+
+308
+00:12:18,083 --> 00:12:20,708
+to start creating your own projects
+and inventions.
+
+309
+00:12:22,375 --> 00:12:25,833
+Oh baby! That’s level 27 - five
+more to go.
+
+310
+00:12:25,833 --> 00:12:28,375
+So this holiday season if you
+or someone you love
+
+311
+00:12:28,375 --> 00:12:30,208
+wants to take the first step of unlocking
+
+312
+00:12:30,208 --> 00:12:32,458
+the really fun and rewarding
+hobby of making stuff
+
+313
+00:12:32,458 --> 00:12:35,208
+CrunchLabs! YEAH!
+
+314
+00:12:35,208 --> 00:12:38,291
+Just scan this QR code or 
+head to Crunchlabs.com
+
+315
+00:12:38,291 --> 00:12:40,708
+FINAL LEVEL LET’S GO!
+
+316
+00:12:40,708 --> 00:12:41,458
+feels like a moment...
+
+317
+00:12:47,666 --> 00:12:50,416
+And so after 10 minutes,
+with a bit of a robotic assist
+
+318
+00:12:50,416 --> 00:12:51,458
+I’m happy to say
+
+319
+00:12:51,458 --> 00:12:52,500
+YEAHH!
+
+320
+00:12:52,500 --> 00:12:54,500
+I finally beat this dumb game
+
+321
+00:12:56,000 --> 00:12:57,541
+We did it!!
+
+322
+00:12:57,541 --> 00:12:58,083
+Gimme some
+
+323
+00:12:58,083 --> 00:12:58,666
+blue
+
+324
+00:12:58,666 --> 00:12:59,166
+red
+
+325
+00:12:59,166 --> 00:12:59,791
+green
+
+326
+00:12:59,791 --> 00:13:00,625
+yellow
+
+327
+00:13:00,625 --> 00:13:01,666
+On to number 2!
+
+328
+00:13:01,666 --> 00:13:03,000
+And that's this little guy.
+
+329
+00:13:03,000 --> 00:13:06,250
+His name is Rocky, and he's a robot
+who's really, really good
+
+330
+00:13:06,250 --> 00:13:07,666
+at only one thing.
+
+331
+00:13:09,208 --> 00:13:09,625
+Dang it.
+
+332
+00:13:09,625 --> 00:13:12,291
+But before I show you just how good
+if you don't happen
+
+333
+00:13:12,291 --> 00:13:14,083
+to have a rock paper scissors
+robot yourself,
+
+334
+00:13:14,083 --> 00:13:15,708
+you should know there's a trick
+you can use
+
+335
+00:13:15,708 --> 00:13:19,000
+playing against other humans
+to win 75% of the time,
+
+336
+00:13:19,000 --> 00:13:22,291
+because a few years
+back, researchers studied 54,000
+
+337
+00:13:22,291 --> 00:13:24,625
+games of rock, paper, scissors
+and discovered a pattern.
+
+338
+00:13:24,625 --> 00:13:25,666
+If your opponent wins,
+
+339
+00:13:25,666 --> 00:13:28,833
+they're slightly more likely
+to stay with their previous choice,
+
+340
+00:13:28,833 --> 00:13:31,625
+and if they lose, they’re slightly
+more likely to shift their choice
+
+341
+00:13:31,625 --> 00:13:34,458
+to the next in line of rock,
+paper, scissors.
+
+342
+00:13:34,458 --> 00:13:35,625
+So here's all you need to remember.
+
+343
+00:13:35,625 --> 00:13:39,083
+If you win, go to the next one in the line in the order 
+of Rock, Paper, scissors..
+
+344
+00:13:39,083 --> 00:13:40,166
+ So if you beat them with rock
+
+345
+00:13:40,166 --> 00:13:41,125
+play paper next.
+
+346
+00:13:41,125 --> 00:13:43,125
+And if you beat them with paper, play scissors next
+
+347
+00:13:43,125 --> 00:13:46,458
+And then if you lose, go backwards
+on the line of Rock, Paper, Scissors. 
+
+348
+00:13:46,458 --> 00:13:51,000
+So if lose with scissors, play paper, if you lose with paper, play Rock
+
+349
+00:13:51,000 --> 00:13:54,000
+Move forward if you win, 
+move backward if you lose
+
+350
+00:13:54,000 --> 00:13:55,750
+Now of course, that doesn't mean
+you'll win every game,
+
+351
+00:13:55,750 --> 00:13:58,791
+but it does increase your odds
+by 10% for any given game.
+
+352
+00:13:58,791 --> 00:14:00,083
+So if you just play best of 20,
+
+353
+00:14:00,083 --> 00:14:03,916
+those odds add up and you'll win
+the series 75% of the time.
+
+354
+00:14:03,916 --> 00:14:04,833
+And as a man of science,
+
+355
+00:14:04,833 --> 00:14:07,458
+I actually tested this myself
+and it totally worked.
+
+356
+00:14:07,458 --> 00:14:08,916
+Again, I didn't win every game,
+
+357
+00:14:08,916 --> 00:14:11,916
+but it just gave me a slight edge,
+which is all it took.
+
+358
+00:14:11,916 --> 00:14:13,083
+Now, as for beating Rocky.
+
+359
+00:14:13,083 --> 00:14:16,958
+Sadly, regardless of your strategy,
+your chances are much,
+
+360
+00:14:16,958 --> 00:14:17,916
+much lower.
+
+361
+00:14:17,916 --> 00:14:18,750
+ROCKY!
+
+362
+00:14:18,750 --> 00:14:20,416
+as in 0%.
+
+363
+00:14:20,416 --> 00:14:21,416
+And that's because Rocky
+
+364
+00:14:21,416 --> 00:14:23,291
+not only tracks
+the position of my hands,
+
+365
+00:14:23,291 --> 00:14:25,041
+so he matches my movements
+up and down,
+
+366
+00:14:25,041 --> 00:14:27,000
+but he checks the position
+of my fingers
+
+367
+00:14:27,000 --> 00:14:28,750
+100 times per second
+
+368
+00:14:28,750 --> 00:14:30,625
+using an IR hand motion detector
+
+369
+00:14:30,625 --> 00:14:33,000
+and a mini computer to determine what I'm throwing.
+
+370
+00:14:33,208 --> 00:14:35,125
+And then once the computer knows
+it, tells the correct
+
+371
+00:14:35,125 --> 00:14:37,791
+servo motors in Rocky's 3D
+printed hand to actuate
+
+372
+00:14:37,791 --> 00:14:39,125
+to throw the winning shape.
+
+373
+00:14:39,625 --> 00:14:42,375
+Now, as you can see,
+whether I go slow
+
+374
+00:14:42,375 --> 00:14:43,250
+Or I go fast.
+
+375
+00:14:45,000 --> 00:14:46,416
+He somehow always wins.
+
+376
+00:14:46,416 --> 00:14:48,166
+The first person to beat him
+fair and square
+
+377
+00:14:48,166 --> 00:14:50,458
+gets the $10,000 cash briefcase.
+
+378
+00:14:50,458 --> 00:14:53,458
+But honestly, I think your chances
+are still better at just hitting
+
+379
+00:14:53,458 --> 00:14:54,041
+the bullseye with the American
+Gladiators tennis ball cannon
+
+380
+00:14:54,041 --> 00:14:56,250
+the bullseye with the American
+Gladiators tennis ball cannon
+
+381
+00:14:59,625 --> 00:15:02,208
+And finally, we made it
+to the number one coolest thing
+
+382
+00:15:02,208 --> 00:15:04,125
+we built the CrunchLabs
+over the past year.
+
+383
+00:15:04,125 --> 00:15:05,833
+The infinite slinky staircase.
+
+384
+00:15:05,833 --> 00:15:08,250
+Like most good inventions,
+the slinky was invented by accident
+
+385
+00:15:08,250 --> 00:15:11,666
+in 1943 by a naval engineer
+who inadvertently knocked
+
+386
+00:15:11,666 --> 00:15:13,625
+a stabilizing
+spring off the shelf and noticed
+
+387
+00:15:13,625 --> 00:15:16,000
+how it walked down
+instead of falling straight off.
+
+388
+00:15:16,000 --> 00:15:18,708
+So he and his wife decided to make
+a toy out of it, call it a slinky.
+
+389
+00:15:18,708 --> 00:15:22,125
+And now, 80 years later, over
+300 million have been sold.
+
+390
+00:15:22,125 --> 00:15:24,375
+And as a kid, I loved Slinkys,
+especially trying
+
+391
+00:15:24,375 --> 00:15:27,083
+to see how many stairs in a row
+I could get it to climb down
+
+392
+00:15:27,083 --> 00:15:29,833
+with my record sadly
+being only 7 or 8.
+
+393
+00:15:29,833 --> 00:15:30,666
+So naturally,
+
+394
+00:15:30,666 --> 00:15:32,875
+now that I'm an engineer,
+it was time to avenge
+
+395
+00:15:32,875 --> 00:15:34,166
+this childhood frustration.
+
+396
+00:15:34,166 --> 00:15:35,000
+The first thought I had was
+
+397
+00:15:35,000 --> 00:15:37,833
+using a treadmill tilted
+at just the right angle.
+
+398
+00:15:37,833 --> 00:15:38,625
+The problem with that was
+
+399
+00:15:38,625 --> 00:15:40,333
+there was very little repeatability,
+
+400
+00:15:40,333 --> 00:15:43,166
+because the landing surface 
+was inclined like a ramp
+
+401
+00:15:43,166 --> 00:15:44,708
+unlike actual stairs
+
+402
+00:15:44,708 --> 00:15:47,458
+So to solve that issue,
+we tried an actual escalator
+
+403
+00:15:47,458 --> 00:15:48,666
+and that worked a little better.
+
+404
+00:15:48,666 --> 00:15:50,500
+But the distance
+between the steps wasn't ideal
+
+405
+00:15:50,500 --> 00:15:52,250
+and the speed
+was a little too slow.
+
+406
+00:15:52,250 --> 00:15:53,375
+And that's when we just decided
+
+407
+00:15:53,375 --> 00:15:55,250
+to make our own prototype
+of an escalator.
+
+408
+00:15:55,250 --> 00:15:56,833
+I could turn with a hand-crank.
+
+409
+00:15:56,833 --> 00:15:59,750
+Fun fact this is how escalators
+actually work.
+
+410
+00:15:59,750 --> 00:16:01,041
+You don't normally think about it,
+
+411
+00:16:01,041 --> 00:16:02,916
+but these stairs
+are making a round trip,
+
+412
+00:16:02,916 --> 00:16:05,708
+so they're coming up below
+you like this upside down.
+
+413
+00:16:05,708 --> 00:16:07,333
+As you make your way down.
+
+414
+00:16:07,333 --> 00:16:10,583
+And that prototype worked well 
+because we got the stair space dialed in
+
+415
+00:16:10,583 --> 00:16:12,958
+but we were having trouble 
+keeping the slinky aligned
+
+416
+00:16:12,958 --> 00:16:16,833
+which is where these 3D printed
+self-centering cones came in handy
+
+417
+00:16:16,833 --> 00:16:19,166
+because if we put one on each stair step,
+
+418
+00:16:19,166 --> 00:16:20,875
+the slinky would self-align
+
+419
+00:16:20,875 --> 00:16:23,625
+and then be in the perfect position
+to fall to the next step.
+
+420
+00:16:23,625 --> 00:16:23,666
+and then be in the perfect position
+to fall to the next step.
+
+421
+00:16:23,666 --> 00:16:25,625
+Finally we got rid of the hand
+crank by adding a motor
+
+422
+00:16:25,625 --> 00:16:27,708
+with a speed controller
+that varies the voltage,
+
+423
+00:16:27,708 --> 00:16:29,916
+so we could get the timing dialed
+in just right,
+
+424
+00:16:29,916 --> 00:16:31,333
+and that was almost perfect.
+
+425
+00:16:31,333 --> 00:16:32,208
+But it turns out the speed
+
+426
+00:16:32,208 --> 00:16:34,958
+of the slinky sort of varies
+slightly over time.
+
+427
+00:16:34,958 --> 00:16:37,458
+So now that the dutiful prototype
+had served its purpose,
+
+428
+00:16:37,458 --> 00:16:39,666
+we made a final version
+that looked beautiful
+
+429
+00:16:39,666 --> 00:16:39,708
+we made a final version
+that looked beautiful
+
+430
+00:16:39,708 --> 00:16:42,125
+and had a time of flight
+proximity sensor on the front,
+
+431
+00:16:42,125 --> 00:16:44,166
+so it would run a closed
+feedback loop
+
+432
+00:16:44,166 --> 00:16:45,500
+to change the speed of the motor
+
+433
+00:16:45,500 --> 00:16:48,833
+to ensure the slinky was always right
+in the middle of the staircase.
+
+434
+00:16:48,833 --> 00:16:50,958
+And when you do all that,
+you get this.
+
+435
+00:16:50,958 --> 00:16:52,708
+But before
+the official demonstration,
+
+436
+00:16:52,708 --> 00:16:55,333
+you should know what I think is
+the coolest thing about a slinky.
+
+437
+00:16:55,333 --> 00:16:58,125
+Because if you let one hang down
+like this and then let it go,
+
+438
+00:16:58,125 --> 00:17:00,500
+the bottom stays perfectly
+still in one spot
+
+439
+00:17:00,500 --> 00:17:02,458
+because it's balanced
+between gravity
+
+440
+00:17:02,458 --> 00:17:04,291
+and the tension force
+pulling it up.
+
+441
+00:17:04,291 --> 00:17:05,625
+And that tension force pulling up
+
+442
+00:17:05,625 --> 00:17:09,083
+stays unchanged until the 
+wave finally propagates down
+
+443
+00:17:09,083 --> 00:17:11,541
+at which point it's like, oh,
+I guess I'm supposed to fall now.
+
+444
+00:17:11,583 --> 00:17:13,333
+And so without
+further ado, here it is.
+
+445
+00:17:13,333 --> 00:17:14,083
+And so without
+further ado, here it is.
+
+446
+00:17:17,250 --> 00:17:19,625
+What's really cool is once
+it's running, you can push either of
+
+447
+00:17:19,625 --> 00:17:23,875
+these two buttons to temporarily slow
+down, or speed up the staircase.
+
+448
+00:17:23,875 --> 00:17:27,416
+After which the sensor takes back over,
+to adjust itself back to the middle
+
+449
+00:17:27,416 --> 00:17:29,750
+Now, given that my childhood record
+was eight steps
+
+450
+00:17:29,750 --> 00:17:31,083
+I'm just going to leave this running
+
+451
+00:17:31,083 --> 00:17:33,208
+to see how much I can beat that by.
+
+452
+00:17:41,125 --> 00:17:41,833
+All right.
+
+453
+00:17:41,833 --> 00:17:45,083
+This is now been running
+just over 48 hours,
+
+454
+00:17:45,083 --> 00:17:47,166
+which means that slinky
+has traveled
+
+455
+00:17:47,166 --> 00:17:51,791
+just over 208,000 stairs,
+which is just over
+
+456
+00:17:51,791 --> 00:17:55,791
+29,000 times more stairs
+than I ever got as a kid.
+
+457
+00:17:55,791 --> 00:17:56,916
+So I'm calling that a W
+
+458
+00:17:56,916 --> 00:17:57,833
+So I'm calling that a W
+
+459
+00:18:00,708 --> 00:18:02,833
+in my ongoing quest
+to be the favorite uncle
+
+460
+00:18:04,333 --> 00:18:06,541
+I’ve tried quite a few things over the years
+
+461
+00:18:09,083 --> 00:18:10,791
+Who’s your favorite uncle?
+
+462
+00:18:10,791 --> 00:18:11,916
+SAY MY NAME
+
+463
+00:18:11,916 --> 00:18:14,375
+But now I finally discovered a much easier way
+
+464
+00:18:14,375 --> 00:18:16,166
+So you too can be the favorite uncle
+
+465
+00:18:16,333 --> 00:18:17,375
+Or Aunt
+
+466
+00:18:17,375 --> 00:18:18,583
+Or even parent
+
+467
+00:18:18,583 --> 00:18:20,958
+By simply gifting a
+young person in your life
+
+468
+00:18:20,958 --> 00:18:23,333
+a CrunchLabs Build Box
+subscription for the holidays
+
+469
+00:18:25,375 --> 00:18:27,416
+So it gets delivered right to their doorstep
+
+470
+00:18:27,416 --> 00:18:29,083
+And then we build a really fun toy together
+
+471
+00:18:29,083 --> 00:18:32,750
+It’s basically like unlocking your own 
+personal Mark Rober video every month
+
+472
+00:18:32,750 --> 00:18:34,416
+Where you learn a new engineering principal
+
+473
+00:18:34,416 --> 00:18:36,666
+That will have you not just
+building like an engineer
+
+474
+00:18:36,666 --> 00:18:37,791
+But more importantly
+
+475
+00:18:37,791 --> 00:18:38,958
+Thinking like an engineer
+
+476
+00:18:38,958 --> 00:18:40,333
+So you’re developing resilience
+
+477
+00:18:40,333 --> 00:18:41,916
+and problem solving skills
+
+478
+00:18:41,916 --> 00:18:44,416
+Which means some day you too 
+could be building robots
+
+479
+00:18:44,416 --> 00:18:46,250
+To avenge your childhood frustrations
+
+480
+00:18:46,250 --> 00:18:47,541
+Not only that, but each month
+
+481
+00:18:47,541 --> 00:18:49,833
+your box has the chance to
+contain the platinum ticket
+
+482
+00:18:49,833 --> 00:18:50,625
+And if you get it?
+
+483
+00:18:52,583 --> 00:18:54,000
+Well then you’re coming 
+out to CrunchLabs
+
+484
+00:18:54,000 --> 00:18:55,875
+to build with me 
+and my team for a day
+
+485
+00:18:55,875 --> 00:18:57,500
+so if you wanna grow your brain
+
+486
+00:18:57,500 --> 00:18:59,625
+in really fun ways with me
+
+487
+00:18:59,625 --> 00:19:03,041
+just head to CrunchLabs.com
+or use the link in the description
+
+488
+00:19:03,041 --> 00:19:04,916
+Where we’re giving away 2 months free
+
+489
+00:19:04,916 --> 00:19:06,791
+As a holiday special
+
+490
+00:19:06,791 --> 00:19:07,958
+Thanks for watching
+

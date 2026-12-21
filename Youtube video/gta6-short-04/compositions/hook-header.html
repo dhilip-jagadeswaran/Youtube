@@ -1,0 +1,29 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .header-slot { position: absolute; left: 120px; top: 288px; width: 760px; height: 162px; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
+    .eyebrow { font-family: "JetBrains Mono", monospace; font-size: 28px; font-weight: 700; letter-spacing: 0.08em; color: #ff3b30; text-transform: uppercase; }
+    .headline { font-family: "Archivo Black", sans-serif; font-size: 42px; line-height: 1.14; color: #ffffff; text-transform: uppercase; }
+    .pill { display: inline-block; background: #ff3b30; color: #ffffff; padding: 2px 12px; border-radius: 8px; }
+    .pill-blue { display: inline-block; background: #2563eb; color: #ffffff; padding: 2px 12px; border-radius: 8px; }
+    #hook-2 { opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="hook-header" data-width="1080" data-height="1920">
+    <div id="hook-1" class="header-slot clip" data-start="0" data-duration="22">
+      <div class="eyebrow">// WANTED · VICE-DALE PD</div>
+      <div class="headline">LUCIA GOT ARRESTED<br />SCREAMING ABOUT <span class="pill">COFFEE</span></div>
+    </div>
+    <div id="hook-2" class="header-slot clip" data-start="22" data-duration="23">
+      <div class="eyebrow">// WAIT FOR THE TWIST</div>
+      <div class="headline">WHAT SHE ACTUALLY LEFT<br />AT THE <span class="pill-blue">COFFEE SHOP</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#hook-1", { opacity: 1 }, 0);
+    tl.to("#hook-1", { opacity: 0, duration: 0.15, ease: "power2.in" }, 21.85);
+    tl.fromTo("#hook-2", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power3.out" }, 22);
+    window.__timelines["hook-header"] = tl;
+    tl.seek(0);
+  </script>
+</template>

@@ -1,0 +1,28 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .header-slot { position: absolute; left: 120px; top: 288px; width: 760px; height: 162px; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
+    .eyebrow { font-family: "JetBrains Mono", monospace; font-size: 28px; font-weight: 700; letter-spacing: 0.08em; color: #00f0ff; text-transform: uppercase; }
+    .headline { font-family: "Archivo Black", sans-serif; font-size: 42px; line-height: 1.14; color: #ffffff; text-transform: uppercase; }
+    .pill { display: inline-block; background: #00f0ff; color: #050c18; padding: 2px 12px; border-radius: 8px; }
+    #hook-2 { opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="hook-header" data-width="1080" data-height="1920">
+    <div id="hook-1" class="header-slot clip" data-start="0" data-duration="18">
+      <div class="eyebrow">// iFRUIT CALL · ATTEMPT #1</div>
+      <div class="headline">JASON CALLED LUCIA<br />AND GOT <span class="pill">DECLINED</span></div>
+    </div>
+    <div id="hook-2" class="header-slot clip" data-start="18" data-duration="19">
+      <div class="eyebrow">// 30 SECONDS LATER...</div>
+      <div class="headline">HE STILL TRIED TO<br /><span class="pill">CALL AGAIN</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#hook-1", { opacity: 1 }, 0);
+    tl.to("#hook-1", { opacity: 0, duration: 0.15, ease: "power2.in" }, 17.85);
+    tl.fromTo("#hook-2", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power3.out" }, 18);
+    window.__timelines["hook-header"] = tl;
+    tl.seek(0);
+  </script>
+</template>

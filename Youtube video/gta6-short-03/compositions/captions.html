@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .cap-group { position: absolute; left: 120px; top: 1126px; width: 656px; height: 116px; display: flex; align-items: center; justify-content: flex-start; opacity: 0; visibility: hidden; }
+    .cap-pill { display: inline-block; max-width: 656px; padding: 14px 24px; border-radius: 16px; background: rgba(7, 16, 32, 0.94); border: 2px solid rgba(0, 240, 255, 0.45); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55); font-family: "Inter", sans-serif; font-weight: 900; font-size: 32px; line-height: 1.18; color: #ffffff; text-align: left; text-transform: uppercase; }
+    .hi { color: #00f0ff; }
+    .cta-pill { background: #00f0ff; color: #050c18; border-color: #00f0ff; font-size: 30px; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="c0" class="cap-group clip" data-start="0.8" data-duration="3.5"><div class="cap-pill">HEY, YOU GOT <span class="hi">LUCIA'S PHONE</span></div></div>
+    <div id="c1" class="cap-group clip" data-start="4.3" data-duration="4.5"><div class="cap-pill">I'M NOT PICKING UP, SO <span class="hi">DEAL WITH IT.</span></div></div>
+    <div id="c2" class="cap-group clip" data-start="8.9" data-duration="3.0"><div class="cap-pill"><span class="hi">BYE.</span></div></div>
+    <div id="c3" class="cap-group clip" data-start="14.2" data-duration="3.6"><div class="cap-pill">AH, <span class="hi">GOD DAMN IT.</span></div></div>
+
+    <div id="c4" class="cap-group clip" data-start="18.2" data-duration="4.5"><div class="cap-pill">CHECKING HER <span class="hi">TEXTS</span> AGAIN...</div></div>
+    <div id="c5" class="cap-group clip" data-start="22.8" data-duration="5.0"><div class="cap-pill">"YOU SLACKIN?" — <span class="hi">"ON A BREAK FYI"</span></div></div>
+
+    <div id="c6" class="cap-group clip" data-start="28.3" data-duration="3.2"><div class="cap-pill">CALLING <span class="hi">ONE MORE TIME...</span></div></div>
+    <div id="c7" class="cap-group clip" data-start="31.5" data-duration="3.9"><div class="cap-pill">STILL NOT PICKING UP. <span class="hi">DEAL WITH IT!</span></div></div>
+    <div id="c8" class="cap-group clip" data-start="35.5" data-duration="1.5"><div class="cap-pill cta-pill">STOP CALLING BRO! COMMENT BELOW</div></div>
+  </div>
+  <script>
+    const cues = [
+      ["#c0", 0.8, 4.3], ["#c1", 4.3, 8.8], ["#c2", 8.9, 11.9], ["#c3", 14.2, 17.8],
+      ["#c4", 18.2, 22.7], ["#c5", 22.8, 27.8], ["#c6", 28.3, 31.5], ["#c7", 31.5, 35.4], ["#c8", 35.5, 37.0]
+    ];
+    const tl = gsap.timeline({ paused: true });
+    for (const [sel, s, e] of cues) {
+      tl.set(sel, { visibility: "visible" }, s);
+      tl.fromTo(sel, { opacity: 0, scale: 0.92 }, { opacity: 1, scale: 1, duration: 0.1, ease: "power2.out" }, s);
+      if (e < 37.0) {
+        tl.to(sel, { opacity: 0, duration: 0.08, ease: "power2.in" }, e - 0.08);
+        tl.set(sel, { opacity: 0, visibility: "hidden" }, e);
+      }
+    }
+    window.__timelines["captions"] = tl;
+    tl.seek(0);
+  </script>
+</template>

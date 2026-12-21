@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "historyId": "bbc1df81-ddf9-422c-8d97-c2b6009e0ae8",
+  "currentRevision": "411eb2f5-6e64-4d14-b20b-82c20e3ebce5",
+  "pendingChanges": false,
+  "files": {
+    "check-report.json": {
+      "hash": "90d8c17ff050538fb1393eed946d34c680403b4e00ceef4dbd76dfd1697acbe8",
+      "content": "/home/djagade/.cache/hyperframes/history/bbc1df81-ddf9-422c-8d97-c2b6009e0ae8/blobs/90/90d8c17ff050538fb1393eed946d34c680403b4e00ceef4dbd76dfd1697acbe8"
+    },
+    "compositions/captions.html": {
+      "hash": "a1f1cd3b442a92947108e7fadb8d45b122b3a65c3883d168aedb51f8444a1086",
+      "content": "/home/djagade/.cache/hyperframes/history/bbc1df81-ddf9-422c-8d97-c2b6009e0ae8/blobs/a1/a1f1cd3b442a92947108e7fadb8d45b122b3a65c3883d168aedb51f8444a1086"
+    },
+    "compositions/hook-header.html": {
+      "hash": "1fdfc4ea9bdad3a4262edf3ea8c8a956e690d49259e41f81abfb106d8cf3a049",
+      "content": "/home/djagade/.cache/hyperframes/history/bbc1df81-ddf9-422c-8d97-c2b6009e0ae8/blobs/1f/1fdfc4ea9bdad3a4262edf3ea8c8a956e690d49259e41f81abfb106d8cf3a049"
+    },
+    "compositions/scene-a.html": {
+      "hash": "dac80e6568ea6b11dfdb6cd56c6889dea79bd486d052c20f0b9e842b78d6c689",
+      "content": "/home/djagade/.cache/hyperframes/history/bbc1df81-ddf9-422c-8d97-c2b6009e0ae8/blobs/da/dac80e6568ea6b11dfdb6cd56c6889dea79bd486d052c20f0b9e842b78d6c689"
+    },
+    "compositions/scene-b.html": {
+      "hash": "0c0ff04d6aeafe1e0ed17e940941d19bdc2bd68f343fe63503139ba5a86f21b1",
+      "content": "/home/djagade/.cache/hyperframes/history/bbc1df81-ddf9-422c-8d97-c2b6009e0ae8/blobs/0c/0c0ff04d6aeafe1e0ed17e940941d19bdc2bd68f343fe63503139ba5a86f21b1"
+    },
+    "compositions/scene-c.html": {
+      "hash": "66b41a9906b7f93134b981e318e46213433f407ee4add412f34a5caf6d557d30",
+      "content": "/home/djagade/.cache/hyperframes/history/bbc1df81-ddf9-422c-8d97-c2b6009e0ae8/blobs/66/66b41a9906b7f93134b981e318e46213433f407ee4add412f34a5caf6d557d30"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "/home/djagade/.cache/hyperframes/history/bbc1df81-ddf9-422c-8d97-c2b6009e0ae8/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "835946e86a474e9ce716773657ecd655b429074b4478d5edc66c766e2dc2e4a5",
+      "content": "/home/djagade/.cache/hyperframes/history/bbc1df81-ddf9-422c-8d97-c2b6009e0ae8/blobs/83/835946e86a474e9ce716773657ecd655b429074b4478d5edc66c766e2dc2e4a5"
+    },
+    "package.json": {
+      "hash": "6a388d5da67e1330348ddd42c2aef1456f3d47d7bc2e1d59e7ddd30c0edbbb61",
+      "content": "/home/djagade/.cache/hyperframes/history/bbc1df81-ddf9-422c-8d97-c2b6009e0ae8/blobs/6a/6a388d5da67e1330348ddd42c2aef1456f3d47d7bc2e1d59e7ddd30c0edbbb61"
+    },
+    "assets/phone_a.mp4": {
+      "hash": "2021801f6f89bc714f4a4caa0641488262766b8766d8e43b94d296c0ebf040c9",
+      "content": "/home/djagade/.cache/hyperframes/history/bbc1df81-ddf9-422c-8d97-c2b6009e0ae8/blobs/20/2021801f6f89bc714f4a4caa0641488262766b8766d8e43b94d296c0ebf040c9"
+    },
+    "assets/phone_b.mp4": {
+      "hash": "35a6d483a2332e07e5ce89e084b0e795160ddcc7e30316a3582f15fd324c614a",
+      "content": "/home/djagade/.cache/hyperframes/history/bbc1df81-ddf9-422c-8d97-c2b6009e0ae8/blobs/35/35a6d483a2332e07e5ce89e084b0e795160ddcc7e30316a3582f15fd324c614a"
+    },
+    "assets/phone_c.mp4": {
+      "hash": "9d0a46fca38b4a289788891199ba3edcdd835d18b06d062b696b22bfd28a72f2",
+      "content": "/home/djagade/.cache/hyperframes/history/bbc1df81-ddf9-422c-8d97-c2b6009e0ae8/blobs/9d/9d0a46fca38b4a289788891199ba3edcdd835d18b06d062b696b22bfd28a72f2"
+    }
+  },
+  "revisions": {
+    "411eb2f5-6e64-4d14-b20b-82c20e3ebce5": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796974790784,
+      "endedAt": 1796974790784,
+      "files": {
+        "check-report.json": {
+          "before": "/home/djagade/.cache/hyperframes/history/bbc1df81-ddf9-422c-8d97-c2b6009e0ae8/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "/home/djagade/.cache/hyperframes/history/bbc1df81-ddf9-422c-8d97-c2b6009e0ae8/blobs/90/90d8c17ff050538fb1393eed946d34c680403b4e00ceef4dbd76dfd1697acbe8"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "00af7edc-c04a-4049-8bfb-62f5cbf14396"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "00af7edc-c04a-4049-8bfb-62f5cbf14396",
+        "scope": "project",
+        "report": "/home/djagade/Dhilip/Learning/gta6-short-03/.hyperframes/artifacts/checks/00af7edc-c04a-4049-8bfb-62f5cbf14396.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796974777595,
+        "contentHash": "657eb6ac26ce6ade133f21e87991a1a8901744bdb9445851915d6c238eba7f32",
+        "revision": null,
+        "inputFingerprint": "2345e6bbf7e6c2d307620fa97f6f32ead9f7362e92b022ec5703996e9638b965",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "96ef069e-617e-4651-a054-d1154f1935dc",
+      "completedAt": 1796974819076,
+      "output": "/home/djagade/Dhilip/Learning/gta6-short-03/output/short-03-needy-voicemail.mp4",
+      "status": "completed",
+      "revision": "411eb2f5-6e64-4d14-b20b-82c20e3ebce5"
+    },
+    "retainedRevisions": [
+      "411eb2f5-6e64-4d14-b20b-82c20e3ebce5"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

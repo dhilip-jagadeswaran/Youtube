@@ -1,0 +1,28 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage-box {
+      position: absolute; left: 24px; top: 465px; width: 1032px; height: 636px;
+      border-radius: 22px; overflow: hidden; background: #000;
+      border: 4px solid #ff7a00;
+      box-shadow: 0 24px 60px rgba(255, 122, 0, 0.24);
+    }
+    .punch-wrap { width: 100%; height: 100%; transform-origin: center center; }
+    video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  </style>
+  <div id="root" data-composition-id="scene-b" data-width="1080" data-height="1920">
+    <div class="stage-box">
+      <div id="punch-b" class="punch-wrap" data-layout-allow-overflow>
+        <video id="vid-b" class="clip" src="assets/cal_b.mp4" data-start="0" data-duration="26.5" data-has-audio="true"></video>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#punch-b", { scale: 1 }, 0);
+    tl.set("#punch-b", { scale: 1.12 }, 11.5);
+    tl.set("#punch-b", { scale: 1.0 }, 18.0);
+    window.__timelines["scene-b"] = tl;
+    tl.seek(0);
+  </script>
+</template>

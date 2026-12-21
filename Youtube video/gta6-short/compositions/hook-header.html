@@ -1,0 +1,79 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .header-slot {
+      position: absolute;
+      left: 120px;
+      top: 288px;
+      width: 760px;
+      height: 162px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 10px;
+    }
+    .eyebrow {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #c6f432;
+      text-transform: uppercase;
+    }
+    .headline {
+      font-family: "Archivo Black", sans-serif;
+      font-size: 44px;
+      line-height: 1.14;
+      letter-spacing: -0.01em;
+      color: #ffffff;
+      text-transform: uppercase;
+    }
+    .lime-pill {
+      display: inline-block;
+      background: #c6f432;
+      color: #09090b;
+      padding: 2px 12px;
+      border-radius: 8px;
+    }
+    #hook-phase-2 {
+      opacity: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="hook-header" data-width="1080" data-height="1920">
+    <div id="hook-phase-1" class="header-slot clip" data-start="0" data-duration="18.7">
+      <div class="eyebrow">// GTA 6 · LEONIDA NIGHTS</div>
+      <div class="headline">
+        HE DISRESPECTED LUCIA<br />AND GOT <span class="lime-pill">CALLED OUT</span>
+      </div>
+    </div>
+
+    <div id="hook-phase-2" class="header-slot clip" data-start="18.7" data-duration="19.3">
+      <div class="eyebrow">// ROUND 1 · PARKING LOT</div>
+      <div class="headline">
+        WAIT FOR JASON'S<br /><span class="lime-pill">KNOCKOUT PUNCH</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Phase 1 is immediately visible on frame 0 (thumbnail hook)
+    tl.set("#hook-phase-1", { opacity: 1 }, 0);
+    tl.to("#hook-phase-1", { opacity: 0, duration: 0.15, ease: "power2.in" }, 18.55);
+
+    // Phase 2 blurs in cleanly at Act 2
+    tl.fromTo(
+      "#hook-phase-2",
+      { opacity: 0, filter: "blur(6px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power3.out" },
+      18.7
+    );
+    window.__timelines["hook-header"] = tl;
+    tl.seek(0);
+  </script>
+</template>
